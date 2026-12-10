@@ -74,6 +74,119 @@ export function AgencyLogo({ client, lang, inverted = false }: AgencyLogoProps) 
             strokeLinecap="square"
           />
         </svg>
+      ) : client.logoStyle === 'alamani' ? (
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 28 28"
+          fill="none"
+          aria-hidden="true"
+          className="shrink-0"
+        >
+          <circle
+            cx="14"
+            cy="14"
+            r="12"
+            stroke={strokeColor}
+            strokeWidth="1.5"
+          />
+          <path
+            d="M9 19.5L14 7.5L19 19.5"
+            stroke={strokeColor}
+            strokeWidth="1.6"
+            strokeLinecap="square"
+            strokeLinejoin="miter"
+          />
+          <path
+            d="M11 15H17"
+            stroke={accentColor}
+            strokeWidth="1.6"
+            strokeLinecap="square"
+          />
+        </svg>
+      ) : client.logoStyle === 'sun' ? (
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 28 28"
+          fill="none"
+          aria-hidden="true"
+          className="shrink-0"
+        >
+          <circle
+            cx="14"
+            cy="14"
+            r="5.5"
+            stroke={strokeColor}
+            strokeWidth="1.5"
+          />
+          <path
+            d="M14 2.5V6M14 22V25.5M2.5 14H6M22 14H25.5M5.9 5.9L8.4 8.4M19.6 19.6L22.1 22.1M22.1 5.9L19.6 8.4M8.4 19.6L5.9 22.1"
+            stroke={accentColor}
+            strokeWidth="1.5"
+            strokeLinecap="square"
+          />
+        </svg>
+      ) : client.logoStyle === 'capital' ? (
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 28 28"
+          fill="none"
+          aria-hidden="true"
+          className="shrink-0"
+        >
+          <path
+            d="M4.5 10.5L14 4L23.5 10.5"
+            stroke={strokeColor}
+            strokeWidth="1.5"
+            strokeLinecap="square"
+            strokeLinejoin="miter"
+          />
+          <path
+            d="M7.5 12V20M14 12V20M20.5 12V20"
+            stroke={strokeColor}
+            strokeWidth="1.5"
+            strokeLinecap="square"
+          />
+          <path
+            d="M4.5 22.5H23.5"
+            stroke={accentColor}
+            strokeWidth="1.7"
+            strokeLinecap="square"
+          />
+        </svg>
+      ) : client.logoStyle === 'city' ? (
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 28 28"
+          fill="none"
+          aria-hidden="true"
+          className="shrink-0"
+        >
+          <rect
+            x="3.5"
+            y="6.5"
+            width="21"
+            height="15"
+            stroke={strokeColor}
+            strokeWidth="1.5"
+          />
+          <path
+            d="M3.5 11.5H24.5M3.5 16.5H24.5M10.5 6.5V11.5M17.5 6.5V11.5M7 11.5V16.5M14 11.5V16.5M21 11.5V16.5M10.5 16.5V21.5M17.5 16.5V21.5"
+            stroke={strokeColor}
+            strokeWidth="1.1"
+          />
+          <rect
+            x="14"
+            y="11.5"
+            width="7"
+            height="5"
+            fill={accentColor}
+            stroke="none"
+          />
+        </svg>
       ) : (
         <svg
           width="28"
