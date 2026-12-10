@@ -1,0 +1,6 @@
+{
+  "name": "ELARQUE — Real Estate Demo System",
+  "description": "Multi-client luxury real estate website template system built by ELARQUE for Moroccan real estate agencies, featuring independent agency branding, bilingual French/Arabic RTL support, and interactive property discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
