@@ -1,10 +1,15 @@
 import type { ClientConfig } from '../types';
 import {
+  aarabProperties,
   alakariaProperties,
+  atlasiaProperties,
   appartTetuanProperties,
   capnordProperties,
+  hajarProperties,
+  masiraProperties,
   porTuCasaProperties,
   respectProperties,
+  sodimarProperties,
   znaidiProperties,
   vipProperties,
   alamaniProperties,
@@ -7411,6 +7416,1966 @@ export const clientConfigs: Record<string, ClientConfig> = {
       image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
     },
     properties: porTuCasaProperties,
+  },
+
+  'masira-immobilier': {
+    slug: 'masira-immobilier',
+    name: 'Masira Immobilier',
+    arabicName: 'مسيرة للعقار',
+    logoStyle: 'prestige',
+    heroStyle: 'editorial-split',
+    heroCollectionLabel: {
+      fr: 'Agent immobilier · Av. Lamfadal Afilal · Tétouan',
+      ar: 'وكيل عقاري · شارع لامفضل أفيلال · تطوان',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'Votre projet immobilier, notre sérieux',
+      ar: 'مشروعكم العقاري وجدّيتنا',
+    },
+    description: {
+      fr: 'Masira Immobilier accompagne acheteurs, vendeurs et locataires à Tétouan — villas, appartements et terrains — avec une note de 4,8★.',
+      ar: 'ترافق مسيرة للعقار المشترين والبائعين والمستأجرين بتطوان — فيلات وشقق وأبقعة — بتقييم 4.8★.',
+    },
+    colors: {
+      primary: '#17555E',
+      primaryText: '#F2FAFA',
+      secondary: '#E8F2F3',
+      surface: '#FFFFFF',
+      surfaceMuted: '#E3EEEF',
+      accent: '#E3A857',
+      accentText: '#2B1B05',
+      text: '#10262A',
+      textMuted: '#4C6469',
+      border: '#D3E3E5',
+    },
+    typography: {
+      displayFont: '"Manrope", system-ui, sans-serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+    heroImageAlt: {
+      fr: 'Villa avec piscine proposée par Masira Immobilier à Tétouan',
+      ar: 'فيلا بمسبح تقدمها مسيرة للعقار بتطوان',
+    },
+    heroHeadline: {
+      fr: 'Un projet immobilier',
+      ar: 'مشروع عقاري',
+    },
+    heroHeadlineAccent: {
+      fr: 'mené avec sérieux.',
+      ar: 'يُدار بجدّية.',
+    },
+    heroDescription: {
+      fr: 'De l’Avenue Lamfadal Afilal au Lot Souani, Masira Immobilier vous accompagne de la première visite jusqu’à la signature — note de 4,8★ sur Google.',
+      ar: 'من شارع لامفضل أفيلال إلى لوت الصواني، ترافقكم مسيرة للعقار من أول زيارة إلى التوقيع — تقييم 4.8★ على جوجل.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir nos biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 5 39 00 00 10',
+    whatsapp: '+212 6 00 00 00 10',
+    email: 'contact@masira-demo.elarque.ma',
+    address: {
+      fr: 'N, 106 Av. Lamfadal Afilal, Tétouan 93040',
+      ar: 'الرقم 106، شارع لامفضل أفيلال، تطوان 93040',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 21h00 (Lun – Sam)',
+      ar: 'مفتوح · يغلق على الساعة 21:00 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Masira Immobilier · Av. Lamfadal Afilal',
+        ar: 'مسيرة للعقار · شارع لامفضل أفيلال',
+      },
+      headline: {
+        fr: 'La confiance d’abord, la transaction ensuite.',
+        ar: 'الثقة أولاً، الصفقة بعدها.',
+      },
+      lead: {
+        fr: 'Une agence du Nord reconnue pour son sérieux : nos clients nous recommandent pour leur professionnalisme.',
+        ar: 'وكالة شمالية معروفة بجدّيتها: يوصي بنا عملاؤنا لاحترافيتهم.',
+      },
+      body: {
+        fr: 'Spécialistes du marché de Tétouan et de sa côte, nous suivons chaque dossier de la visite jusqu’au notaire. Villas Avenue Lamfadal Afilal, appartements Avenue des FAR, penthouses au Souani ou terrains : chaque bien est vérifié, chaque étape expliquée. Note de 4,8★ sur Google, 10 avis.',
+        ar: 'متخصصون في سوق تطوان وساحلها، نتابع كل ملف من الزيارة إلى الموثق. فيلات بشارع لامفضل أفيلال وشقق بشارع FAR وبنتهاوس بالصواني وأبقعة: كل عقار يُدقق وكل خطوة تُشرح. تقييم 4.8★ على جوجل، 10 تقييمات.',
+      },
+      mainImage: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+      secondaryImage: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+      ctaLabel: {
+        fr: 'Notre manière de faire',
+        ar: 'طريقتنا في العمل',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Explorer nos biens',
+      ar: 'استكشفوا عقاراتنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Villas, appartements, terrains et studios à Tétouan.',
+      ar: 'فيلات وشقق وأبقعة وستوديوهات بتطوان',
+    },
+    categories: [
+      {
+        id: 'masira-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas & Penthouses', ar: 'فيلات وبنتهاوس' },
+        subtitle: { fr: 'Lamfadal Afilal & Souani', ar: 'لامفضل أفيلال والصواني' },
+        image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+        countLabel: { fr: 'Jardins & piscines', ar: 'حدائق ومسابح' },
+      },
+      {
+        id: 'masira-cat-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements', ar: 'شقق' },
+        subtitle: { fr: 'Av. des FAR & centre', ar: 'شارع FAR والوسط' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Vente & location', ar: 'بيع وكراء' },
+      },
+      {
+        id: 'masira-cat-land',
+        filterType: 'land',
+        title: { fr: 'Terrains', ar: 'أبقعة' },
+        subtitle: { fr: 'Tétouan résidentiel', ar: 'تطوان السكنية' },
+        image: '/src/assets/images/prestige_hero_palmeraie_1796907763427.jpg',
+        countLabel: { fr: 'Titres vérifiés', ar: 'رسوم مدققة' },
+      },
+      {
+        id: 'masira-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous nos biens', ar: 'كل عقاراتنا' },
+        subtitle: { fr: 'Masira Immobilier · Tétouan', ar: 'مسيرة للعقار · تطوان' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Masira',
+      ar: 'اختيار مسيرة',
+    },
+    signatureSubtitle: {
+      fr: 'Trois adresses phares à Tétouan.',
+      ar: 'ثلاثة عناوين بارزة بتطوان.',
+    },
+    signatureSlugs: [
+      'villa-lamfadal-afilal-masira',
+      'penthouse-lot-souani-masira',
+      'appartement-av-des-far-masira',
+    ],
+    about: {
+      title: {
+        fr: 'Une agence sérieuse, notée 4,8★',
+        ar: 'وكالة جادّة بتقييم 4.8★',
+      },
+      lead: {
+        fr: 'Masira Immobilier est notée 4,8★ par 10 clients sur Google.',
+        ar: 'تحصل مسيرة للعقار على تقييم 4.8★ من 10 عملاء على جوجل.',
+      },
+      body: {
+        fr: 'Notre force tient dans le suivi : un interlocuteur unique, des dossiers vérifiés et des délais tenus. De la visite à la signature notariale, nous accompagnons vendeurs, acheteurs et locataires avec la même exigence — y compris après la vente, avec le rapatriement des fonds et les démarches administratives.',
+        ar: 'قوتنا في المتابعة: مخاطب واحد وملفات مدققة وآجال محترمة. من الزيارة إلى التوقيع التوثيقي، نرافق البائعين والمشترين والمستأجرين بالمعيار نفسه — حتى بعد البيع، مع تحويل الأوراق والمساطر الإدارية.',
+      },
+      values: {
+        fr: [
+          'Note 4,8★ sur Google · 10 avis (réel)',
+          'N 106 Av. Lamfadal Afilal, Tétouan 93040 (réel)',
+          'Ouvert jusqu’à 21h00 (réel)',
+        ],
+        ar: [
+          'تقييم 4.8★ على جوجل · 10 تقييمات (فعلي)',
+          'الرقم 106 شارع لامفضل أفيلال، تطوان 93040 (فعلي)',
+          'مفتوح حتى الساعة 21:00 (فعلي)',
+        ],
+      },
+      stats: [
+        {
+          value: '4,8★',
+          label: { fr: 'Note Google · 10 avis (réel)', ar: 'تقييم جوجل · 10 تقييمات (فعلي)' },
+        },
+        {
+          value: '21h',
+          label: { fr: 'Fermeture quotidienne (réel)', ar: 'الإغلاق اليومي (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Masira',
+      ar: 'منهجية مسيرة',
+    },
+    advantagesSubtitle: {
+      fr: 'Quatre engagements, du premier appel à la signature.',
+      ar: 'أربعة التزامات من أول اتصال إلى التوقيع.',
+    },
+    advantages: [
+      {
+        id: 'verification',
+        icon: 'shield',
+        title: { fr: 'Biens vérifiés', ar: 'عقارات مدققة' },
+        description: {
+          fr: 'Titres, superficies et état général contrôlés avant présentation.',
+          ar: 'الرسوم والمساحات والحالة العامة تُفحص قبل العرض.',
+        },
+      },
+      {
+        id: 'suivi',
+        icon: 'compass',
+        title: { fr: 'Suivi complet', ar: 'متابعة كاملة' },
+        description: {
+          fr: 'Un interlocuteur unique jusqu’à la remise des clés.',
+          ar: 'مخاطب واحد إلى غاية تسليم المفاتيح.',
+        },
+      },
+      {
+        id: 'disponibilite',
+        icon: 'key',
+        title: { fr: 'Ouvert jusqu’à 21h', ar: 'مفتوح حتى 21:00' },
+        description: {
+          fr: 'Une équipe disponible tard le soir, tous les jours.',
+          ar: 'فريق متاح حتى وقت متأخر كل يوم.',
+        },
+      },
+      {
+        id: 'transparence',
+        icon: 'landmark',
+        title: { fr: 'Transparence', ar: 'شفافية' },
+        description: {
+          fr: 'Prix, charges et délais expliqués avant tout engagement.',
+          ar: 'الأسعار والتكاليف والآجال تُشرح قبل أي التزام.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Avenue Lamfadal Afilal',
+        ar: 'أسلوب الحياة · شارع لامفضل أفيلال',
+      },
+      headline: {
+        fr: 'Le Tétouan résidentiel au quotidien.',
+        ar: 'تطوان السكنية في الحياة اليومية.',
+      },
+      lead: {
+        fr: 'Écoles, marchés, parcs et accès direct au centre : l’Avenue Lamfadal Afilal offre un cadre familial prisé.',
+        ar: 'مدارس وأسواق وحدائق ووصول مباشر للوسط: يوفر شارع لامفضل أفيلال إطاراً عائلياً محبوباً.',
+      },
+      mainImage: '/src/assets/images/prestige_hero_palmeraie_1796907763427.jpg',
+      secondaryImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      highlights: [
+        {
+          title: { fr: 'Avenue Lamfadal Afilal', ar: 'شارع لامفضل أفيلال' },
+          description: {
+            fr: 'Résidences récentes, commerces de proximité et calme.',
+            ar: 'إقامات حديثة ومحلات قريبة وهدوء.',
+          },
+        },
+        {
+          title: { fr: 'Lot Souani', ar: 'لوت الصواني' },
+          description: {
+            fr: 'Nouvelles adresses entre aéroport et centre-ville.',
+            ar: 'عناوين جديدة بين المطار ووسط المدينة.',
+          },
+        },
+        {
+          title: { fr: 'Centre de Tétouan', ar: 'وسط تطوان' },
+          description: {
+            fr: 'Université, Médina et administrés à quelques minutes.',
+            ar: 'جامعة ومدينة عتيقة وإدارات على بعد دقائق.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Masira',
+        ar: 'مشروعكم مع مسيرة',
+      },
+      headline: {
+        fr: 'De la visite à la signature.',
+        ar: 'من الزيارة إلى التوقيع.',
+      },
+      lead: {
+        fr: 'Quatre étapes claires, un suivi constant.',
+        ar: 'أربع مراحل واضحة ومتابعة مستمرة.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Nous contacter', ar: 'التواصل' },
+          description: {
+            fr: 'Appelez-nous ou passez au N 106 Av. Lamfadal Afilal.',
+            ar: 'اتصلوا بنا أو مروا بالرقم 106 بشارع لامفضل أفيلال.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Définir le besoin', ar: 'تحديد الحاجة' },
+          description: {
+            fr: 'Budget, secteur et critères : nous ciblons le bon bien.',
+            ar: 'الميزانية والمنطقة والمعايير: نستهدف العقار المناسب.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter et choisir', ar: 'المعاينة والاختيار' },
+          description: {
+            fr: 'Visites organisées et dossier complet sur chaque bien.',
+            ar: 'زيارات منظمة وملف كامل عن كل عقار.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Signer et récupérer', ar: 'التوقيع والاستلام' },
+          description: {
+            fr: 'Dossier notarial suivi et remise des clés.',
+            ar: 'ملف توثيقي متابع وتسليم المفاتيح.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Des clients suivis, notés 4,8★.',
+        ar: 'عملاء متابعون بتقييم 4.8★.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Villa Avenue Lamfadal Afilal achetée sans mauvaise surprise : dossier propre, délais tenus et accompagnement notarial impeccable.',
+            ar: 'فيلا بشارع لامفضل أفيلال اشتريناها دون مفاجآت: ملف نظيف وآجال محترمة ومرافقة توثيقية مثالية.',
+          },
+          author: { fr: 'Youssef A. (Client démo)', ar: 'يوسف أ. (عميل تجريبي)' },
+          context: { fr: 'Achat villa · Tétouan', ar: 'شراء فيلا · تطوان' },
+        },
+        {
+          quote: {
+            fr: 'Équipe disponible jusqu’à 21h, réponses rapides et appartement conforme à la visite.',
+            ar: 'فريق متاح حتى 21:00 وردود سريعة وشقة مطابقة للمعاينة.',
+          },
+          author: { fr: 'Salma K. (Cliente démo)', ar: 'سلمى ك. (عميلة تجريبية)' },
+          context: { fr: 'Location T3 · Av. des FAR', ar: 'كراء T3 · شارع FAR' },
+        },
+        {
+          quote: {
+            fr: 'Terrain viabilisé acheté en deux semaines, titres vérifiés et études coordonnées par leur soin.',
+            ar: 'بقعة مؤمّنة اشتريناها في أسبوعين ورسوم مدققة ودراسات منسقة منهم.',
+          },
+          author: { fr: 'Omar B. (Client démo)', ar: 'عمر ب. (عميل تجريبي)' },
+          context: { fr: 'Achat terrain · Tétouan', ar: 'شراء بقعة · تطوان' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'N 106 Av. Lamfadal Afilal · Tétouan',
+        ar: 'الرقم 106 شارع لامفضل أفيلال · تطوان',
+      },
+      headline: {
+        fr: 'Parlons de votre projet immobilier.',
+        ar: 'لنتحدث عن مشروعكم العقاري.',
+      },
+      description: {
+        fr: 'Masira Immobilier vous répond jusqu’à 21h00, du lundi au samedi.',
+        ar: 'تجيبكم مسيرة للعقار حتى الساعة 21:00، من الاثنين إلى السبت.',
+      },
+      image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+    },
+    properties: masiraProperties,
+  },
+
+  'hajar-beniache': {
+    slug: 'hajar-beniache',
+    name: 'Hajar Beniache',
+    arabicName: 'عقارات هاجر بنيعش',
+    logoStyle: 'atlas',
+    heroStyle: 'cinematic',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Av. des FAR · Tétouan',
+      ar: 'وكالة عقارية · شارع القوات المسلحة الملكية · تطوان',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: '54 clients nous font confiance',
+      ar: '54 عميلاً يثقون بنا',
+    },
+    description: {
+      fr: 'Hajar Beniache : agence immobilière à Tétouan notée 5,0★ par 54 clients sur Google.',
+      ar: 'عقارات هاجر بنيعش: وكالة عقارية بتطوان تحصل على 5.0★ من 54 عميلاً على جوجل.',
+    },
+    colors: {
+      primary: '#7A2E3B',
+      primaryText: '#FBF3F4',
+      secondary: '#F4E9EB',
+      surface: '#FFFFFF',
+      surfaceMuted: '#EFE2E5',
+      accent: '#C9A227',
+      accentText: '#241C02',
+      text: '#231417',
+      textMuted: '#675256',
+      border: '#E4D5D8',
+    },
+    typography: {
+      displayFont: '"Playfair Display", Georgia, serif',
+      bodyFont: '"Manrope", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/prestige_routecasa_villa_1796908501894.jpg',
+    heroImageAlt: {
+      fr: 'Villa proposée par Hajar Beniache à Tétouan',
+      ar: 'فيلا تقدمها عقارات هاجر بنيعش بتطوان',
+    },
+    heroHeadline: {
+      fr: 'L’immobilier à Tétouan,',
+      ar: 'العقار بتطوان،',
+    },
+    heroHeadlineAccent: {
+      fr: 'noté 5,0★.',
+      ar: 'بتقييم 5.0★.',
+    },
+    heroDescription: {
+      fr: 'Villas, appartements et terrains Avenue des FAR et ses environs : 54 clients nous confient leurs projets, et la note sur Google le confirme.',
+      ar: 'فيلات وشقق وأبقعة بشارع FAR وضواحيها: 54 عميلاً ي يوكلوننا بمشاريعهم، وتقييم جوجل يؤكد ذلك.',
+    },
+    heroPrimaryCta: {
+      fr: 'Découvrir nos biens',
+      ar: 'اكتشفوا عقاراتنا',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 5 39 00 00 11',
+    whatsapp: '+212 6 00 00 00 11',
+    email: 'contact@hajar-demo.elarque.ma',
+    address: {
+      fr: 'Av. des FAR, Tétouan 93000',
+      ar: 'شارع القوات المسلحة الملكية، تطوان 93000',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 18h30 (Lun – Sam)',
+      ar: 'مفتوح · يغلق على الساعة 18:30 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Hajar Beniache · Av. des FAR',
+        ar: 'عقارات هاجر بنيعش · شارع FAR',
+      },
+      headline: {
+        fr: 'Une relation qui dure, une note qui le prouve.',
+        ar: 'علاقة تدوم وتقييم يؤكد ذلك.',
+      },
+      lead: {
+        fr: '5,0★ sur Google : la confiance de 54 clients raconte notre façon de travailler.',
+        ar: '5.0★ على جوجل: ثقة 54 عميلاً تروي طريقة عملنا.',
+      },
+      body: {
+        fr: 'Basée Avenue des FAR à Tétouan, Hajar Beniache accompagne chaque projet avec écoute et rigueur : sélection locataire, dossiers notariaux, estimations gratuites et suivi après-vente. Nos clients apprécient notre transparence sur les prix et nos délais tenus — 54 avis, note parfaite.',
+        ar: 'مقرها بشارع FAR بتطوان، ترافق عقارات هاجر بنيعش كل مشروع بإنصات ودقة: اختيار المستأجرين وملفات توثيقية وتقديرات مجانية ومتابعة بعد البيع. يقدّر عملاؤنا شفافيتنا في الأسعار وآجالنا المحترمة — 54 تقييماً ومثالي.',
+      },
+      mainImage: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+      secondaryImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      ctaLabel: {
+        fr: 'Nos domaines d’expertise',
+        ar: 'مجالات خبرتنا',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Nos biens',
+      ar: 'عقاراتنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Avenue des FAR, Médina et côte de Tétouan.',
+      ar: 'شارع FAR والمدينة العتيقة وساحل تطوان.',
+    },
+    categories: [
+      {
+        id: 'hajar-cat-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements & Penthouses', ar: 'شقق وبنتهاوس' },
+        subtitle: { fr: 'Av. des FAR & centre', ar: 'شارع FAR والوسط' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: 'Vente & location', ar: 'بيع وكراء' },
+      },
+      {
+        id: 'hajar-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas', ar: 'فيلات' },
+        subtitle: { fr: 'Av. Alger & Tétouan', ar: 'شارع الجزائر وتطوان' },
+        image: '/src/assets/images/prestige_routecasa_villa_1796908501894.jpg',
+        countLabel: { fr: 'Piscines & jardins', ar: 'مسابح وحدائق' },
+      },
+      {
+        id: 'hajar-cat-houses-land',
+        filterType: 'house',
+        title: { fr: 'Maisons & Terrains', ar: 'منازل وأبقعة' },
+        subtitle: { fr: 'Tétouan & M’Diq', ar: 'تطوان ومضيق' },
+        image: '/src/assets/images/prestige_medina_riad_1796907767363.jpg',
+        countLabel: { fr: 'Familles & investissement', ar: 'عائلات واستثمار' },
+      },
+      {
+        id: 'hajar-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous nos biens', ar: 'كل عقاراتنا' },
+        subtitle: { fr: 'Hajar Beniache · Tétouan', ar: 'هاجر بنيعش · تطوان' },
+        image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Hajar Beniache',
+      ar: 'اختيار هاجر بنيعش',
+    },
+    signatureSubtitle: {
+      fr: 'Trois dossiers plébiscités par nos clients.',
+      ar: 'ثلاثة ملفات يحبها عملاؤنا.',
+    },
+    signatureSlugs: [
+      'villa-avec-piscine-av-alger-hajar',
+      'appartement-t3-av-des-far-hajar',
+      'penthouse-terrasse-pres-medina-hajar',
+    ],
+    about: {
+      title: {
+        fr: '54 clients, une note parfaite',
+        ar: '54 عميلاً وتقييم مثالي',
+      },
+      lead: {
+        fr: 'Hajar Beniache est notée 5,0★ par 54 clients sur Google.',
+        ar: 'يحصل عقارات هاجر بنيعش على تقييم 5.0★ من 54 عميلاً على جوجل.',
+      },
+      body: {
+        fr: 'Une note parfaite sur 54 avis n’est pas un hasard : elle vient d’un travail constant sur la transparence, la disponibilité et le suivi. Chaque bien est présenté avec ses atouts réels, chaque état des frais expliqué, chaque étape notariale accompagnée — de la première visite à la remise des clés.',
+        ar: 'تقييم مثالي على 54 تقييماً ليس مصادفة: بل نتيجة عمل مستمر على الشفرافية والتوفر والمتابعة. كل عقار يُعرض بمزاياه الحقيقية وكل كلفة تُشرح وكل خطوة توثيقية تُرافق — من أول زيارة إلى تسليم المفاتيح.',
+      },
+      values: {
+        fr: [
+          'Note 5,0★ sur Google · 54 avis (réel)',
+          'Av. des FAR, Tétouan 93000 (réel)',
+          'Ferme à 18h30 · estimations gratuites',
+        ],
+        ar: [
+          'تقييم 5.0★ على جوجل · 54 تقييماً (فعلي)',
+          'شارع FAR، تطوان 93000 (فعلي)',
+          'الإغلاق على 18:30 · تقديرات مجانية',
+        ],
+      },
+      stats: [
+        {
+          value: '5,0★',
+          label: { fr: 'Note Google · 54 avis (réel)', ar: 'تقييم جوجل · 54 تقييماً (فعلي)' },
+        },
+        {
+          value: '54',
+          label: { fr: 'Clients accompagnés (réel)', ar: 'عملاء مرفقون (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Hajar',
+      ar: 'منهجية هاجر',
+    },
+    advantagesSubtitle: {
+      fr: 'Ce que 54 clients ont apprécié.',
+      ar: 'ما ارتضاه 54 عميلاً.',
+    },
+    advantages: [
+      {
+        id: 'transparence',
+        icon: 'shield',
+        title: { fr: 'Prix transparents', ar: 'أسعار شفافة' },
+        description: {
+          fr: 'Estimations honnêtes et frais expliqués dès le départ.',
+          ar: 'تقديرات صادقة وتكاليف موضحة من البداية.',
+        },
+      },
+      {
+        id: 'disponibilite',
+        icon: 'compass',
+        title: { fr: 'Écoute constante', ar: 'إنصات دائم' },
+        description: {
+          fr: 'Une équipe joignable et réactive du lundi au samedi.',
+          ar: 'فريق متاح ومتجاوب من الاثنين إلى السبت.',
+        },
+      },
+      {
+        id: 'notaire',
+        icon: 'landmark',
+        title: { fr: 'Suivi notarial', ar: 'متابعة توثيقية' },
+        description: {
+          fr: 'Dossiers vérifiés et coordination jusqu’à l’acte.',
+          ar: 'ملفات مدققة وتنسيق إلى غاية العقد.',
+        },
+      },
+      {
+        id: 'gestion',
+        icon: 'key',
+        title: { fr: 'Gestion locative', ar: 'تدبير كرائي' },
+        description: {
+          fr: 'Sélection locataire, quittances et suivi pour les propriétaires.',
+          ar: 'اختيار المستأجر والإيصالات والمتابعة للمالكين.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Avenue des FAR',
+        ar: 'أسلوب الحياة · شارع FAR',
+      },
+      headline: {
+        fr: 'Le cœur battant de Tétouan.',
+        ar: 'قلب تطوان النابض.',
+      },
+      lead: {
+        fr: 'L’Avenue des FAR relie quartiers résidentiels, commerces et université : un secteur vivant toute l’année.',
+        ar: 'يربط شارع FAR الأحياء السكنية والمحلات والجامعة: منطقة نشطة طوال السنة.',
+      },
+      mainImage: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+      secondaryImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      highlights: [
+        {
+          title: { fr: 'Av. des FAR', ar: 'شارع FAR' },
+          description: {
+            fr: 'Commerces, cafés et transports au quotidien.',
+            ar: 'محلات ومطاعم ونقل في الحياة اليومية.',
+          },
+        },
+        {
+          title: { fr: 'Médina de Tétouan', ar: 'مدينة تطوان العتيقة' },
+          description: {
+            fr: 'Patrimoine mondial UNESCO à quelques minutes.',
+            ar: 'تراث عالمي لدى اليونسكو على بعد دقائق.',
+          },
+        },
+        {
+          title: { fr: 'Côte proche', ar: 'الساحل القريب' },
+          description: {
+            fr: 'Martil et M’Diq pour les week-ends.',
+            ar: 'مرتيل ومضيق لنهايات الأسبوع.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Hajar',
+        ar: 'مشروعكم مع هاجر',
+      },
+      headline: {
+        fr: 'Un accompagnement sans faille.',
+        ar: 'مرافقة لا تخطئ.',
+      },
+      lead: {
+        fr: 'La méthode qui a convaincu 54 clients.',
+        ar: 'المنهجية التي أقنعت 54 عميلاً.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Prendre contact', ar: 'التواصل' },
+          description: {
+            fr: 'Un appel ou un passage Avenue des FAR.',
+            ar: 'اتصال أو مرور بشارع FAR.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Estimer gratuitement', ar: 'التقدير المجاني' },
+          description: {
+            fr: 'Estimation honnête de votre bien, sans engagement.',
+            ar: 'تقدير صادق لعقاركم دون التزام.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter', ar: 'المعاينة' },
+          description: {
+            fr: 'Biens présentés avec leurs vrais atouts.',
+            ar: 'عقارات تُعرض ببياناتها الحقيقية.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Conclure', ar: 'الإحراز' },
+          description: {
+            fr: 'Signature notariale suivie et clés remises.',
+            ar: 'توقيع توثيقي متابع وتسليم المفاتيح.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Une note de 5,0★ sur 54 avis.',
+        ar: 'تقييم 5.0★ على 54 تقييماً.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Estimation juste, vente conclue rapidement et dossier notarial impeccable. Une équipe digne de confiance.',
+            ar: 'تقدير عادل وبيع مكتمل بسرعة وملف توثيقي مثالي. فريق جدير بالثقة.',
+          },
+          author: { fr: 'Khadija M. (Cliente démo)', ar: 'خديجة م. (عميلة تجريبية)' },
+          context: { fr: 'Vente appartement · Av. des FAR', ar: 'بيع شقة · شارع FAR' },
+        },
+        {
+          quote: {
+            fr: 'Penthouse près de la Médina trouvé en trois visites, toutes les questions réglées avant la signature.',
+            ar: 'بنتهاوس قرب المدينة العتيقة وجدناه بثلاث زيارات وكل الأسئلة حُلت قبل التوقيع.',
+          },
+          author: { fr: 'Rachid T. (Client démo)', ar: 'رشيد ت. (عميل تجريبي)' },
+          context: { fr: 'Achat penthouse · Tétouan', ar: 'شراء بنتهاوس · تطوان' },
+        },
+        {
+          quote: {
+            fr: 'Gestion locative au top : locataire sélectionné, quittances ponctuelles et zéro souci.',
+            ar: 'تدبير كرائي في القمة: مستأجر منتقى وإيصالات في وقتها وصفر هموم.',
+          },
+          author: { fr: 'Fatima Z. (Cliente démo)', ar: 'فاطمة ز. (عميلة تجريبية)' },
+          context: { fr: 'Propriétaire · Av. des FAR', ar: 'ملّاك · شارع FAR' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'Av. des FAR · Tétouan 93000',
+        ar: 'شارع FAR · تطوان 93000',
+      },
+      headline: {
+        fr: 'Confiez-nous votre projet.',
+        ar: 'اختاروا مشروعكم لنا.',
+      },
+      description: {
+        fr: 'Hajar Beniache vous répond jusqu’à 18h30, du lundi au samedi.',
+        ar: 'تجيبكم عقارات هاجر بنيعش حتى الساعة 18:30، من الاثنين إلى السبت.',
+      },
+      image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+    },
+    properties: hajarProperties,
+  },
+
+  'atlasia-realty': {
+    slug: 'atlasia-realty',
+    name: 'Atlasia Realty',
+    arabicName: 'أطلسيا للعقار',
+    logoStyle: 'vip',
+    heroStyle: 'editorial-split',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Av. Alger · Tétouan',
+      ar: 'وكالة عقارية · شارع الجزائر · تطوان',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'Une nouvelle adresse à Tétouan',
+      ar: 'عنوان جديد بتطوان',
+    },
+    description: {
+      fr: 'Atlasia Realty : agence immobilière Avenue Alger à Tétouan, notée 5,0★ sur Google.',
+      ar: 'أطلسيا ريلتي: وكالة عقارية بشارع الجزائر بتطوان، تحصل على 5.0★ على جوجل.',
+    },
+    colors: {
+      primary: '#1F5673',
+      primaryText: '#F2F8FB',
+      secondary: '#E9F1F6',
+      surface: '#FFFFFF',
+      surfaceMuted: '#E1ECF3',
+      accent: '#F0B66A',
+      accentText: '#2C1B05',
+      text: '#12232E',
+      textMuted: '#4E6472',
+      border: '#D5E3EC',
+    },
+    typography: {
+      displayFont: '"Cormorant Garamond", Georgia, serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+    heroImageAlt: {
+      fr: 'Villa proposée par Atlasia Realty à Tétouan',
+      ar: 'فيلا تقدمها أطلسيا ريلتي بتطوان',
+    },
+    heroHeadline: {
+      fr: 'L’immobilier pensé',
+      ar: 'عقار يُفكَّر',
+    },
+    heroHeadlineAccent: {
+      fr: 'autrement.',
+      ar: 'بطريقة أخرى.',
+    },
+    heroDescription: {
+      fr: 'Atlasia Realty accompagne vos projets Avenue Alger et sur toute la région de Tétouan : location, vente et terrains, avec une note parfaite de 5,0★.',
+      ar: 'ترافق أطلسيا ريلتي مشاريعكم بشارع الجزائر وبرسم تطوان كامل: كراء وبيع وأبقعة، بتقييم مثالي 5.0★.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir les biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 5 39 00 00 12',
+    whatsapp: '+212 6 00 00 00 12',
+    email: 'contact@atlasia-demo.elarque.ma',
+    address: {
+      fr: 'Av. Alger, Tétouan 93000',
+      ar: 'شارع الجزائر، تطوان 93000',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 18h00 (Lun – Sam)',
+      ar: 'مفتوح · يغلق على الساعة 18:00 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Atlasia Realty · Av. Alger',
+        ar: 'أطلسيا ريلتي · شارع الجزائر',
+      },
+      headline: {
+        fr: 'La clarté, du premier échange à la signature.',
+        ar: 'الوضوح من أول تبادل إلى التوقيع.',
+      },
+      lead: {
+        fr: 'Une agence jeune qui fait les choses proprement : dossiers complets et réponses rapides.',
+        ar: 'وكالة شابة تدير الأمور بنظافة: ملفات كاملة وردود سريعة.',
+      },
+      body: {
+        fr: 'Installée Avenue Alger à Tétouan, Atlasia Realty couvre la location, la vente et les terrains sur la ville et sa côte — Cabo Negro, M’Diq, le centre-ville et la Médina. Chaque bien est présenté avec des informations exactes, chaque visite est préparée, chaque dossier avance à un rythme clair. Note de 5,0★ sur Google.',
+        ar: 'مقيمة بشارع الجزائر بتطوان، تغطي أطلسيا ريلتي الكراء والبيع والأبقعة بالمدينة وساحلها — كابو نيغرو ومضيق ووسط المدينة والمدينة العتيقة. كل عقار يُعرض بمعلومات دقيقة وكل زيارة تُعدّ وكل ملف يتقدم بإيقاع واضح. تقييم 5.0★ على جوجل.',
+      },
+      mainImage: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+      secondaryImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      ctaLabel: {
+        fr: 'Découvrir l’agence',
+        ar: 'اكتشفوا الوكالة',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Explorer les biens',
+      ar: 'استكشفوا العقارات',
+    },
+    categoriesSubtitle: {
+      fr: 'Locations et ventes entre Av. Alger et la côte.',
+      ar: 'كراء وبيع بين شارع الجزائر والساحل.',
+    },
+    categories: [
+      {
+        id: 'atlasia-cat-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements & Penthouses', ar: 'شقق وبنتهاوس' },
+        subtitle: { fr: 'Av. Alger & centre-ville', ar: 'شارع الجزائر ووسط المدينة' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Vente & location', ar: 'بيع وكراء' },
+      },
+      {
+        id: 'atlasia-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas', ar: 'فيلات' },
+        subtitle: { fr: 'Cabo Negro & Tétouan', ar: 'كابو نيغرو وتطوان' },
+        image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+        countLabel: { fr: 'Piscines & domaines', ar: 'مسابح ومجمّعات' },
+      },
+      {
+        id: 'atlasia-cat-houses',
+        filterType: 'house',
+        title: { fr: 'Maisons & Terrains', ar: 'منازل وأبقعة' },
+        subtitle: { fr: 'Presse Médina & périphérie', ar: 'قرب المدينة العتيقة والضاحية' },
+        image: '/src/assets/images/prestige_medina_riad_1796907767363.jpg',
+        countLabel: { fr: 'Titres vérifiés', ar: 'رسوم مدققة' },
+      },
+      {
+        id: 'atlasia-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous les biens', ar: 'كل العقارات' },
+        subtitle: { fr: 'Atlasia Realty · Tétouan', ar: 'أطلسيا ريلتي · تطوان' },
+        image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Atlasia',
+      ar: 'اختيار أطلسيا',
+    },
+    signatureSubtitle: {
+      fr: 'Trois adresses du moment à Tétouan.',
+      ar: 'ثلاثة عناوين للحظة بتطوان.',
+    },
+    signatureSlugs: [
+      'villa-piscine-cabo-negro-atlasia',
+      'penthouse-avec-terrasse-av-alger-atlasia',
+      'appartement-t2-location-av-alger-atlasia',
+    ],
+    about: {
+      title: {
+        fr: 'Une agence notée 5,0★',
+        ar: 'وكالة بتقييم 5.0★',
+      },
+      lead: {
+        fr: 'Atlasia Realty est notée 5,0★ sur Google.',
+        ar: 'يحصل أطلسيا ريلتي على تقييم 5.0★ على جوجل.',
+      },
+      body: {
+        fr: 'Notre réputation tient à trois choses : des informations exactes sur chaque bien, des réponses rapides à chaque demande et un suivi régulier jusqu’à la signature. Que vous louiez un T2 Avenue Alger ou achetiez une villa à Cabo Negro, vous bénéficiez du même niveau d’attention.',
+        ar: 'سمعتنا تكمن في ثلاثة أشياء: معلومات دقيقة عن كل عقار وردود سريعة على كل طلب ومتابعة منتظمة إلى غاية التوقيع. سواء استأجرتم T2 بشارع الجزائر أو اشتريتم فيلا بكابو نيغرو، تستفيدون من مستوى الاهتمام نفسه.',
+      },
+      values: {
+        fr: [
+          'Note 5,0★ sur Google (réel)',
+          'Av. Alger, Tétouan 93000 (réel)',
+          'Location, vente et terrains',
+        ],
+        ar: [
+          'تقييم 5.0★ على جوجل (فعلي)',
+          'شارع الجزائر، تطوان 93000 (فعلي)',
+          'كراء وبيع وأبقعة',
+        ],
+      },
+      stats: [
+        {
+          value: '5,0★',
+          label: { fr: 'Note Google (réel)', ar: 'تقييم جوجل (فعلي)' },
+        },
+        {
+          value: '18h',
+          label: { fr: 'Fermeture quotidienne', ar: 'الإغلاق اليومي' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Atlasia',
+      ar: 'منهجية أطلسيا',
+    },
+    advantagesSubtitle: {
+      fr: 'Simple, clair et sans mauvaise surprise.',
+      ar: 'بسيطة وواضحة دون مفاجآت.',
+    },
+    advantages: [
+      {
+        id: 'exactitude',
+        icon: 'shield',
+        title: { fr: 'Informations exactes', ar: 'معلومات دقيقة' },
+        description: {
+          fr: 'Surfaces, prix et état conformes à la réalité du bien.',
+          ar: 'المساحات والأسعار والحالة مطابقة لواقع العقار.',
+        },
+      },
+      {
+        id: 'rapidite',
+        icon: 'compass',
+        title: { fr: 'Réponses rapides', ar: 'ردود سريعة' },
+        description: {
+          fr: 'Chaque demande reçoit une réponse dans la journée.',
+          ar: 'كل طلب يجد جوابه في نفس اليوم.',
+        },
+      },
+      {
+        id: 'selection',
+        icon: 'key',
+        title: { fr: 'Biens sélectionnés', ar: 'عقارات منتقاة' },
+        description: {
+          fr: 'Seuls des biens conformes à votre recherche sont présentés.',
+          ar: 'لا تُعرض إلا عقارات تطابق بحثكم.',
+        },
+      },
+      {
+        id: 'suivi',
+        icon: 'landmark',
+        title: { fr: 'Suivi jusqu’à la signature', ar: 'متابعة إلى التوقيع' },
+        description: {
+          fr: 'Dossier notarial coordonné et clés remises en main propre.',
+          ar: 'ملف توثيقي منسق وتسليم المفاتيح باليد.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Avenue Alger',
+        ar: 'أسلوب الحياة · شارع الجزائر',
+      },
+      headline: {
+        fr: 'Le centre de Tétouan à portée.',
+        ar: 'وسط تطوان في المتناول.',
+      },
+      lead: {
+        fr: 'Commerces, écoles et transports : l’Avenue Alger est une adresse pratique pour la vie quotidienne.',
+        ar: 'محلات ومدارس ونقل: شارع الجزائر عنوان عملي للحياة اليومية.',
+      },
+      mainImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      secondaryImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      highlights: [
+        {
+          title: { fr: 'Av. Alger', ar: 'شارع الجزائر' },
+          description: {
+            fr: 'Artère centrale, commerces et services au quotidien.',
+            ar: 'شريان مركزي ومحلات وخدمات يومية.',
+          },
+        },
+        {
+          title: { fr: 'Centre-ville', ar: 'وسط المدينة' },
+          description: {
+            fr: 'Université, Médina et administrés à quelques minutes.',
+            ar: 'جامعة ومدينة عتيقة وإدارات على بعد دقائق.',
+          },
+        },
+        {
+          title: { fr: 'La côte', ar: 'الساحل' },
+          description: {
+            fr: 'Martil, M’Diq et Cabo Negro pour le week-end.',
+            ar: 'مرتيل ومضيق وكابو نيغرو لنهاية الأسبوع.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Atlasia',
+        ar: 'مشروعكم مع أطلسيا',
+      },
+      headline: {
+        fr: 'Quatre étapes, zéro friction.',
+        ar: 'أربع مراحل وصفر احتكاك.',
+      },
+      lead: {
+        fr: 'Une méthode simple, pensée pour vous faire gagner du temps.',
+        ar: 'منهجية بسيطة صُمّمت لتوفير وقتكم.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Nous écrire', ar: 'المراسلة' },
+          description: {
+            fr: 'Un message ou un appel : nous répondons dans la journée.',
+            ar: 'رسالة أو اتصال: نجيب في نفس اليوم.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Recevoir une sélection', ar: 'اختيار' },
+          description: {
+            fr: 'Une short-list de biens qui correspondent vraiment.',
+            ar: 'قائمة قصيرة من العقارات التي تطابق فعلاً.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter', ar: 'المعاينة' },
+          description: {
+            fr: 'Visites organisées avec toutes les informations.',
+            ar: 'زيارات منظمة مع كل المعلومات.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Finaliser', ar: 'الإنجاز' },
+          description: {
+            fr: 'Dossier notarial coordonné jusqu’aux clés.',
+            ar: 'ملف توثيقي منسق إلى غاية المفاتيح.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’experience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'La simplicité, notée 5,0★.',
+        ar: 'البساطة، بتقييم 5.0★.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Sélection courte et pertinente, visites bien préparées et réponse le jour même. Très professionnels.',
+            ar: 'اختيار قصير ودقيق وزيارات معدّة جيداً ورد في نفس اليوم. محترفون جداً.',
+          },
+          author: { fr: 'Nabil E. (Client démo)', ar: 'نبيل إ. (عميل تجريبي)' },
+          context: { fr: 'Location T2 · Av. Alger', ar: 'كراء T2 · شارع الجزائر' },
+        },
+        {
+          quote: {
+            fr: 'Villa à Cabo Negro achetée sans stress : titre vérifié, études suivies et clés remises rapidement.',
+            ar: 'فيلا بكابو نيغرو اشتريناها دون توتر: رسم مدقق ودراسات متابعة وتسليم سريع.',
+          },
+          author: { fr: 'Imane & Yassine R. (Clients démo)', ar: 'إيمان ويسين ر. (عميلان تجريبيان)' },
+          context: { fr: 'Achat villa · Cabo Negro', ar: 'شراء فيلا · كابو نيغرو' },
+        },
+        {
+          quote: {
+            fr: 'Penthouse Avenue Alger : informations exactes, prix honnête et dossier notarial sans faute.',
+            ar: 'بنتهاوس بشارع الجزائر: معلومات دقيقة وأسعار صادقة وملف توثيقي دون خطأ.',
+          },
+          author: { fr: 'Sofia L. (Cliente démo)', ar: 'صوفيا ل. (عميلة تجريبية)' },
+          context: { fr: 'Achat penthouse · Tétouan', ar: 'شراء بنتهاوس · تطوان' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'Av. Alger · Tétouan 93000',
+        ar: 'شارع الجزائر · تطوان 93000',
+      },
+      headline: {
+        fr: 'Donnons une nouvelle adresse à votre projet.',
+        ar: 'لنمنح مشروعكم عنواناً جديداً.',
+      },
+      description: {
+        fr: 'Atlasia Realty vous répond du lundi au samedi, jusqu’à 18h00.',
+        ar: 'تجيبكم أطلسيا ريلتي من الاثنين إلى السبت حتى الساعة 18:00.',
+      },
+      image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+    },
+    properties: atlasiaProperties,
+  },
+
+  'sodimar': {
+    slug: 'sodimar',
+    name: 'Agence immobilière Sodimar',
+    arabicName: 'وكالة سوديمار العقارية',
+    logoStyle: 'sun',
+    heroStyle: 'cinematic',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Église de Martil · Tétouan',
+      ar: 'وكالة عقارية · كنيسة مرتيل · تطوان',
+    },
+    city: { fr: 'Martil, Tétouan', ar: 'مرتيل، تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'L’immobilier au bord de mer',
+      ar: 'العقار على ضفة البحر',
+    },
+    description: {
+      fr: 'Sodimar : agence immobilière à Martil notée 4,8★ par 50 clients sur Google.',
+      ar: 'سوديمار: وكالة عقارية بمرتيل تحصل على 4.8★ من 50 عميلاً على جوجل.',
+    },
+    colors: {
+      primary: '#2A6F97',
+      primaryText: '#F4F9FC',
+      secondary: '#E9F2F8',
+      surface: '#FFFFFF',
+      surfaceMuted: '#DFEBF4',
+      accent: '#F4A259',
+      accentText: '#2C1806',
+      text: '#10222E',
+      textMuted: '#4C6572',
+      border: '#D4E3EE',
+    },
+    typography: {
+      displayFont: '"Playfair Display", Georgia, serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/prestige_hero_palmeraie_1796907763427.jpg',
+    heroImageAlt: {
+      fr: 'Villa proposée par Sodimar à Martil',
+      ar: 'فيلا تقدمها سوديمار بمرتيل',
+    },
+    heroHeadline: {
+      fr: 'Vivre à Martil,',
+      ar: 'العيش في مرتيل،',
+    },
+    heroHeadlineAccent: {
+      fr: 'l’espace en plus.',
+      ar: 'مع مساحة إضافية.',
+    },
+    heroDescription: {
+      fr: 'Sodimar vous accompagne sur le front de mer de Martil et à Tétouan : appartements, villas et terrains — 50 clients notent l’agence 4,8★.',
+      ar: 'ترافقكم سوديمار على واجهة مرتيل وتطوان: شقق وفيلات وأبقعة — 50 عميلاً يقيمون الوكالة بـ 4.8★.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir les biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 7 07 31 75 85',
+    whatsapp: '+212 7 07 31 75 85',
+    email: 'contact@sodimar-demo.elarque.ma',
+    address: {
+      fr: 'Local N1, JP8G+F97 Église de Martil, 55 Av. Abderahman III, Martil 93150',
+      ar: 'لوكل N1، JP8G+F97 كنيسة مرتيل، 55 شارع عبد الرحمن الثالث، مرتيل 93150',
+    },
+    workingHours: {
+      fr: 'Fermé actuellement · Ouvre à 9h00 (mardi)',
+      ar: 'مغلق حالياً · يفتح يوم الثلاثاء على الساعة 9:00',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Sodimar · Église de Martil',
+        ar: 'سوديمار · كنيسة مرتيل',
+      },
+      headline: {
+        fr: 'L’agence qui connaît chaque rue de Martil.',
+        ar: 'الوكالة التي تعرف كل زنقة بمرتيل.',
+      },
+      lead: {
+        fr: '50 clients nous confient leurs projets, note de 4,8★ sur Google.',
+        ar: '50 عميلاً ي يوكلوننا بمشاريعهم، تقييم 4.8★ على جوجل.',
+      },
+      body: {
+        fr: 'Au cœur de Martil, face à l’Église sur la 55 Avenue Abderahman III, Sodimar couvre la côte de Tétouan : appartements de standing, villas avec piscine, maisons familiales et terrains. Notre équipe ouvre à 9h00 et connaît chaque immeuble, chaque plage et chaque opportunité du secteur — notée 4,8★ par 50 clients.',
+        ar: 'في قلب مرتيل أمام الكنيسة بشارع عبد الرحمن الثالث 55، تغطي سوديمار ساحل تطوان: شقق راقية وفيلات بمسبح ومنازل عائلية وأبقعة. يفتح فريقنا على الساعة 9:00 ويعرف كل عمارة وكل شاطئ وكل فرصة في المنطقة — تقييم 4.8★ من 50 عميلاً.',
+      },
+      mainImage: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      ctaLabel: {
+        fr: 'Notre terrain de jeu',
+        ar: 'ميدان لعبنا',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Nos biens',
+      ar: 'عقاراتنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Du front de mer aux quartiers résidentiels.',
+      ar: 'من الواجهة البحرية إلى الأحياء السكنية.',
+    },
+    categories: [
+      {
+        id: 'sodimar-cat-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements & Penthouses', ar: 'شقق وبنتهاوس' },
+        subtitle: { fr: 'Martil front de mer', ar: 'مرتيل الواجهة البحرية' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: 'Vente & location', ar: 'بيع وكراء' },
+      },
+      {
+        id: 'sodimar-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas', ar: 'فيلات' },
+        subtitle: { fr: 'Martil & alentours', ar: 'مرتيل وضواحيها' },
+        image: '/src/assets/images/prestige_routecasa_villa_1796908501894.jpg',
+        countLabel: { fr: 'Piscines & jardins', ar: 'مسابح وحدائق' },
+      },
+      {
+        id: 'sodimar-cat-houses',
+        filterType: 'house',
+        title: { fr: 'Maisons & Terrains', ar: 'منازل وأبقعة' },
+        subtitle: { fr: 'Av. Abderahman III & Martil', ar: 'شارع عبد الرحمن الثالث ومرتيل' },
+        image: '/src/assets/images/prestige_medina_riad_1796907767363.jpg',
+        countLabel: { fr: 'Familles & investissement', ar: 'عائلات واستثمار' },
+      },
+      {
+        id: 'sodimar-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous nos biens', ar: 'كل عقاراتنا' },
+        subtitle: { fr: 'Sodimar · Martil', ar: 'سوديمار · مرتيل' },
+        image: '/src/assets/images/prestige_hero_palmeraie_1796907763427.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Sodimar',
+      ar: 'اختيار سوديمار',
+    },
+    signatureSubtitle: {
+      fr: 'Trois biens plébiscités sur la côte.',
+      ar: 'ثلاثة عقارات محبوبة على الساحل.',
+    },
+    signatureSlugs: [
+      'villa-avec-piscine-martil-sodimar',
+      'appartement-t3-martil-sodimar',
+      'penthouse-luxe-martil-sodimar',
+    ],
+    about: {
+      title: {
+        fr: 'Une agence du bord de mer, notée 4,8★',
+        ar: 'وكالة على ضفة البحر بتقييم 4.8★',
+      },
+      lead: {
+        fr: 'Sodimar est notée 4,8★ par 50 clients sur Google.',
+        ar: 'تحصل سوديمار على تقييم 4.8★ من 50 عميلاً على جوجل.',
+      },
+      body: {
+        fr: 'Depuis l’Église de Martil, nous suivons tout le marché côtier : locations saisonnières, résidences principales, ventes et terrains. Notre force : la connaissance intime du secteur — immeubles, plages, quartiers — et un service qui a convaincu 50 clients à leur retour sur Google.',
+        ar: 'من كنيسة مرتيل، نتابع كل السوق الساحلي: كراء موسمي وإقامات رئيسية وبيع وأبقعة. قوتنا: الإلمام الدقيق بالمنطقة — عمارات وشواطئ وأحياء — وخدمة أقنعت 50 عميلاً بإعادة تقييمهم على جوجل.',
+      },
+      values: {
+        fr: [
+          'Note 4,8★ sur Google · 50 avis (réel)',
+          '55 Av. Abderahman III, Martil 93150 (réel)',
+          'Ouverture à 9h00 · 07 07 31 75 85 (réel)',
+        ],
+        ar: [
+          'تقييم 4.8★ على جوجل · 50 تقييماً (فعلي)',
+          '55 شارع عبد الرحمن الثالث، مرتيل 93150 (فعلي)',
+          'الفتح على 9:00 · 07 07 31 75 85 (فعلي)',
+        ],
+      },
+      stats: [
+        {
+          value: '4,8★',
+          label: { fr: 'Note Google · 50 avis (réel)', ar: 'تقييم جوجل · 50 تقييماً (فعلي)' },
+        },
+        {
+          value: '9h',
+          label: { fr: 'Ouverture du mardi (réel)', ar: 'فتح يوم الثلاثاء (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Sodimar',
+      ar: 'منهجية سوديمار',
+    },
+    advantagesSubtitle: {
+      fr: 'L’expertise locale, au service de votre projet.',
+      ar: 'الخبرة المحلية في خدمة مشروعكم.',
+    },
+    advantages: [
+      {
+        id: 'connaissance',
+        icon: 'compass',
+        title: { fr: 'Connaissance du secteur', ar: 'إلمام بالمنطقة' },
+        description: {
+          fr: 'Chaque immeuble, chaque plage, chaque rue de Martil.',
+          ar: 'كل عمارة وكل شاطئ وكل زنقة بمرتيل.',
+        },
+      },
+      {
+        id: 'ouverture',
+        icon: 'key',
+        title: { fr: 'Ouvert dès 9h00', ar: 'مفتوح ابتداءً من 9:00' },
+        description: {
+          fr: 'Une équipe matinale pour vos visites tôt dans la journée.',
+          ar: 'فريق صباحي لزياراتكم في بداية اليوم.',
+        },
+      },
+      {
+        id: 'dossier',
+        icon: 'shield',
+        title: { fr: 'Dossiers soignés', ar: 'ملفات متقنة' },
+        description: {
+          fr: 'Titres vérifiés et suivi notarial jusqu’à l’acte.',
+          ar: 'رسوم مدققة ومتابعة توثيقية إلى العقد.',
+        },
+      },
+      {
+        id: 'estimation',
+        icon: 'landmark',
+        title: { fr: 'Estimation gratuite', ar: 'تقدير مجاني' },
+        description: {
+          fr: 'Une valorisation honnête de votre bien, sans engagement.',
+          ar: 'تقييم صادق لعقاركم دون التزام.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Martil',
+        ar: 'أسلوب الحياة · مرتيل',
+      },
+      headline: {
+        fr: 'La plage comme jardin.',
+        ar: 'الشاطئ كلحديقة.',
+      },
+      lead: {
+        fr: 'Promenade maritime, restaurants de poisson, marchés et golfs : Martil vit au rythme de la mer toute l’année.',
+        ar: 'ممشى بحري ومطاعم الأسواق وأسواق وملاعب غولف: تعيش مرتيل إيقاع البحر طوال السنة.',
+      },
+      mainImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      highlights: [
+        {
+          title: { fr: 'Front de mer', ar: 'الواجهة البحرية' },
+          description: {
+            fr: 'Plage surveillée et promenade à tout moment.',
+            ar: 'شاطئ مراقب وممشى في كل وقت.',
+          },
+        },
+        {
+          title: { fr: '55 Av. Abderahman III', ar: '55 شارع عبد الرحمن الثالث' },
+          description: {
+            fr: 'Commerces, écoles et vie de quartier.',
+            ar: 'محلات ومدارس وحياة حي.',
+          },
+        },
+        {
+          title: { fr: 'Cabo Negro & M’Diq', ar: 'كابو نيغرو ومضيق' },
+          description: {
+            fr: 'Golfs, villas et escapades à deux pas.',
+            ar: 'ملاعب غولف وفيلات ورحلات على خطوات.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Sodimar',
+        ar: 'مشروعكم مع سوديمار',
+      },
+      headline: {
+        fr: 'Un accompagnement de la plage à la signature.',
+        ar: 'مرافقة من الشاطئ إلى التوقيع.',
+      },
+      lead: {
+        fr: 'Quatre étapes, une équipe qui connaît le terrain.',
+        ar: 'أربع مراحل وفريق يعرف الأرض.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Appelez-nous', ar: 'الاتصال' },
+          description: {
+            fr: '07 07 31 75 85 — équipe disponible dès 9h00.',
+            ar: '07 07 31 75 85 — فريق متاح ابتداءً من 9:00.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Cadrez le projet', ar: 'تحديد المشروع' },
+          description: {
+            fr: 'Secteur, budget et critères : nous ciblons juste.',
+            ar: 'المنطقة والميزانية والمعايير: نستهدف بدقة.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter sur place', ar: 'المعاينة الميدانية' },
+          description: {
+            fr: 'Visites guidées par qui connaît chaque immeuble.',
+            ar: 'زيارات يرشدكم فيها من يعرف كل عمارة.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Signer sereinement', ar: 'التوقيع باطمئنان' },
+          description: {
+            fr: 'Dossier notarial vérifié et clés remises.',
+            ar: 'ملف توثيقي مدقق وتسليم المفاتيح.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: '50 clients satisfaits, notés 4,8★.',
+        ar: '50 عميلاً راضياً بتقييم 4.8★.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Connaissance du marché impressionnante : ils connaissent chaque immeuble de Martil et ses vraies qualités.',
+            ar: 'إلمام مذهل بالسوق: يعرفون كل عمارة بمرتيل ومزاياها الحقيقية.',
+          },
+          author: { fr: 'Mehdi C. (Client démo)', ar: 'مهدي ق. (عميل تجريبي)' },
+          context: { fr: 'Achat T3 · Martil', ar: 'شراء T3 · مرتيل' },
+        },
+        {
+          quote: {
+            fr: 'Estimation gratuite juste et vente conclue en un mois. Téléphone répondu dès 9h du matin.',
+            ar: 'تقدير مجاني عادل وبيع مكتمل في شهر. هاتف يُجيب ابتداءً من 9:00 صباحاً.',
+          },
+          author: { fr: 'Aïcha P. (Cliente démo)', ar: 'عائشة ب. (عميلة تجريبية)' },
+          context: { fr: 'Vente villa · Martil', ar: 'بيع فيلا · مرتيل' },
+        },
+        {
+          quote: {
+            fr: 'Penthouse loué haut saison en deux jours, bail expliqué clairement et suivi régulier.',
+            ar: 'بنتهاوس كُرّر في موسم الذروة بيوتين وعقد موضح ومتابعة منتظمة.',
+          },
+          author: { fr: 'Karim D. (Client démo)', ar: 'كريم د. (عميل تجريبي)' },
+          context: { fr: 'Propriétaire · Martil', ar: 'ملّاك · مرتيل' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: '55 Av. Abderahman III · Martil 93150',
+        ar: '55 شارع عبد الرحمن الثالث · مرتيل 93150',
+      },
+      headline: {
+        fr: 'Trouvons votre bien sur la côte.',
+        ar: 'لنجد عقاركم على الساحل.',
+      },
+      description: {
+        fr: 'Sodimar vous répond au 07 07 31 75 85, dès 9h00.',
+        ar: 'تجيبكم سوديمار على الرقم 07 07 31 75 85، ابتداءً من 9:00.',
+      },
+      image: '/src/assets/images/prestige_hero_palmeraie_1796907763427.jpg',
+    },
+    properties: sodimarProperties,
+  },
+
+  'aarab-agence': {
+    slug: 'aarab-agence',
+    name: 'Aarab Agence Immobilière',
+    arabicName: 'عقار عراب',
+    logoStyle: 'alamani',
+    heroStyle: 'editorial-split',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Wilaya center · Tétouan',
+      ar: 'وكالة عقارية · مركز الولاية · تطوان',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'Votre agence de quartier',
+      ar: 'وكالتكم المحلية',
+    },
+    description: {
+      fr: 'Aarab Agence Immobilière : service de proximité au 96 Av. Mouha Ouhammou Zayani, Wilaya center, Tétouan.',
+      ar: 'عقار عراب: خدمة قريبة بالرقم 96 شارع موحا أوحمو الزياني، مركز الولاية، تطوان.',
+    },
+    colors: {
+      primary: '#9C4221',
+      primaryText: '#FCF5F0',
+      secondary: '#F7EBE3',
+      surface: '#FFFFFF',
+      surfaceMuted: '#F2E4D9',
+      accent: '#3D7A5A',
+      accentText: '#0F2318',
+      text: '#27150D',
+      textMuted: '#6B5449',
+      border: '#E9D9CD',
+    },
+    typography: {
+      displayFont: '"Manrope", system-ui, sans-serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+    heroImageAlt: {
+      fr: 'Résidence proposée par Aarab Agence à Tétouan',
+      ar: 'إقامة تقدمها عقار عراب بتطوان',
+    },
+    heroHeadline: {
+      fr: 'À deux pas',
+      ar: 'على خطوات',
+    },
+    heroHeadlineAccent: {
+      fr: 'de la Wilaya.',
+      ar: 'من الولاية.',
+    },
+    heroDescription: {
+      fr: 'Au 96 Avenue Mouha Ouhammou Zayani, Aarab Agence Immobilière vous sert à Wilaya center : locations, ventes et terrains, avec un numéro direct et une équipe disponible jusqu’à 19h.',
+      ar: 'بالرقم 96 بشارع موحا أوحمو الزياني، تخدمكم عقار عراب بمركز الولاية: كراء وبيع وأبقعة، مع رقم مباشر وفريق متاح حتى الساعة 19:00.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir nos biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous appeler',
+      ar: 'اتصل بنا',
+    },
+    phone: '+212 6 80 44 11 52',
+    whatsapp: '+212 6 80 44 11 52',
+    email: 'contact@aarab-demo.elarque.ma',
+    address: {
+      fr: '96 Av. Mouha Ouhammou Zayani, Tétouan — Wilaya center',
+      ar: '96 شارع موحا أوحمو الزياني، تطوان — مركز الولاية',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 19h00 · Ouvre à 10h00 (mardi)',
+      ar: 'مفتوح · يغلق على 19:00 · يفتح يوم الثلاثاء على 10:00',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Aarab Agence · 96 Av. Mouha Ouhammou Zayani',
+        ar: 'عقار عراب · 96 شارع موحا أوحمو الزياني',
+      },
+      headline: {
+        fr: 'Proche de tout, proche de vous.',
+        ar: 'قريب من كل شيء، قريب منكم.',
+      },
+      lead: {
+        fr: 'Une agence de quartier : on vous connaît, on vous répond, on vous suit.',
+        ar: 'وكالة محلية: نعرفكم ونجيبكم ونراجعكم.',
+      },
+      body: {
+        fr: 'Située au 96 Avenue Mouha Ouhammou Zayani, en plein Wilaya center de Tétouan, Aarab Agence Immobilière est l’adresse de proximité pour louer, vendre ou acquérir. Banques, administrés, université et commerces sont à portée — et notre équipe vous répond jusqu’à 19h00, jusqu’à 10h00 le mardi pour l’ouverture.',
+        ar: 'مقامة بالرقم 96 بشارع موحا أوحمو الزياني بمركز الولاية بتطوان، عقار عراب هي العنوان القريب للكراء والبيع والاقتناء. بنوك وإدارات وجامعة ومحلات في المتناول — وفريقنا يجيبكم حتى الساعة 19:00، ويُفتح يوم الثلاثاء على الساعة 10:00.',
+      },
+      mainImage: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+      secondaryImage: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+      ctaLabel: {
+        fr: 'Ce que nous faisons',
+        ar: 'ما نقوم به',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Nos biens',
+      ar: 'عقاراتنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Locations et ventes à Wilaya center et ses environs.',
+      ar: 'كراء وبيع بمركز الولاية وضواحيه.',
+    },
+    categories: [
+      {
+        id: 'aarab-cat-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements & Studios', ar: 'شقق وستوديوهات' },
+        subtitle: { fr: 'Wilaya center & université', ar: 'مركز الولاية والجامعة' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Vente & location', ar: 'بيع وكراء' },
+      },
+      {
+        id: 'aarab-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas', ar: 'فيلات' },
+        subtitle: { fr: 'Tétouan résidentiel', ar: 'تطوان السكنية' },
+        image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+        countLabel: { fr: 'Jardins & piscines', ar: 'حدائق ومسابح' },
+      },
+      {
+        id: 'aarab-cat-houses',
+        filterType: 'house',
+        title: { fr: 'Maisons & Terrains', ar: 'منازل وأبقعة' },
+        subtitle: { fr: 'Wilaya center & alentours', ar: 'مركز الولاية وضواحيه' },
+        image: '/src/assets/images/prestige_medina_riad_1796907767363.jpg',
+        countLabel: { fr: 'Titres vérifiés', ar: 'رسوم مدققة' },
+      },
+      {
+        id: 'aarab-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous nos biens', ar: 'كل عقاراتنا' },
+        subtitle: { fr: 'Aarab Agence · Tétouan', ar: 'عقار عراب · تطوان' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Aarab',
+      ar: 'اختيار عراب',
+    },
+    signatureSubtitle: {
+      fr: 'Trois biens à Wilaya center et ses environs.',
+      ar: 'ثلاثة عقارات بمركز الولاية وضواحيه.',
+    },
+    signatureSlugs: [
+      'villa-avec-piscine-tetouan-aarab',
+      'appartement-t3-vente-wilaya-center-aarab',
+      'appartement-t2-av-mouha-zayani-aarab',
+    ],
+    about: {
+      title: {
+        fr: 'L’agence de proximité de Tétouan',
+        ar: 'وكالة الحي القريبة بتطوان',
+      },
+      lead: {
+        fr: 'Au cœur de Wilaya center, Aarab Agence Immobilière vous accompagne au quotidien.',
+        ar: 'في قلب مركز الولاية، ترافقكم عقار عراب يومياً.',
+      },
+      body: {
+        fr: 'Notre force, c’est la proximité : un bureau accessible Avenue Mouha Ouhammou Zayani, un direct au 06 80 44 11 52 et une équipe qui connaît chaque administré, chaque banque et chaque quartier. Locations meublées, ventes familiales, terrains : nous traitons chaque dossier avec la même attention, du premier appel jusqu’aux clés.',
+        ar: 'قوتنا القرب: مكتب في متناول بشارع موحا أوحمو الزياني ورقم مباشر على 06 80 44 11 52 وفريق يعرف كل إدارة وكل بنك وكل حي. كراء مفروش وبيع عائلي وأبقعة: نعالج كل ملف بالعناية نفسها من أول اتصال إلى المفاتيح.',
+      },
+      values: {
+        fr: [
+          '96 Av. Mouha Ouhammou Zayani, Wilaya center (réel)',
+          'Ouvre 10h00 · Ferme 19h00 (réel)',
+          '06 80 44 11 52 (réel)',
+        ],
+        ar: [
+          '96 شارع موحا أوحمو الزياني، مركز الولاية (فعلي)',
+          'الفتح 10:00 · الإغلاق 19:00 (فعلي)',
+          '06 80 44 11 52 (فعلي)',
+        ],
+      },
+      stats: [
+        {
+          value: '19h',
+          label: { fr: 'Fermeture quotidienne (réel)', ar: 'الإغلاق اليومي (فعلي)' },
+        },
+        {
+          value: '10h',
+          label: { fr: 'Ouverture du mardi (réel)', ar: 'فتح يوم الثلاثاء (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Aarab',
+      ar: 'منهجية عراب',
+    },
+    advantagesSubtitle: {
+      fr: 'La proximité, notre seul secret.',
+      ar: 'القرب هو سرنا الوحيد.',
+    },
+    advantages: [
+      {
+        id: 'proximite',
+        icon: 'compass',
+        title: { fr: 'Bureau de quartier', ar: 'مكتب الحي' },
+        description: {
+          fr: 'Au 96 Av. Mouha Ouhammou Zayani, en plein centre.',
+          ar: 'بالرقم 96 بشارع موحا أوحمو الزياني في القلب.',
+        },
+      },
+      {
+        id: 'direct',
+        icon: 'key',
+        title: { fr: 'Numéro direct', ar: 'رقم مباشر' },
+        description: {
+          fr: '06 80 44 11 52 : un vrai contact, pas un standard.',
+          ar: '06 80 44 11 52: تواصل حقيقي لا مركز اتصال.',
+        },
+      },
+      {
+        id: 'horaires',
+        icon: 'landmark',
+        title: { fr: 'Ouvert jusqu’à 19h', ar: 'مفتوح حتى 19:00' },
+        description: {
+          fr: 'Une équipe disponible après le travail, du lundi au samedi.',
+          ar: 'فريق متاح بعد العمل من الاثنين إلى السبت.',
+        },
+      },
+      {
+        id: 'dossier',
+        icon: 'shield',
+        title: { fr: 'Dossiers vérifiés', ar: 'ملفات مدققة' },
+        description: {
+          fr: 'Titres fonciers contrôlés avant chaque transaction.',
+          ar: 'رسوم عقارية تُفحص قبل كل صفقة.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Wilaya center',
+        ar: 'أسلوب الحياة · مركز الولاية',
+      },
+      headline: {
+        fr: 'Tout à portée de main.',
+        ar: 'كل شيء في المتناول.',
+      },
+      lead: {
+        fr: 'Administrés, banques, université et commerces : vivre à Wilaya center, c’est gagner du temps chaque jour.',
+        ar: 'إدارات وبنوك وجامعة ومحلات: العيش بمركز الولاية يعني توفير الوقت كل يوم.',
+      },
+      mainImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      secondaryImage: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+      highlights: [
+        {
+          title: { fr: 'Wilaya center', ar: 'مركز الولاية' },
+          description: {
+            fr: 'Cœur administratif et commerçant de Tétouan.',
+            ar: 'القلب الإداري والتجاري لتطوان.',
+          },
+        },
+        {
+          title: { fr: 'Av. Mouha Ouhammou Zayani', ar: 'شارع موحا أوحمو الزياني' },
+          description: {
+            fr: 'Artère animée, cafés et transports.',
+            ar: 'شريان نشط ومطاعم ونقل.',
+          },
+        },
+        {
+          title: { fr: 'Université & Médina', ar: 'الجامعة والمدينة العتيقة' },
+          description: {
+            fr: 'Étudiants et patrimoine à quelques pas.',
+            ar: 'طلبة وتراث على خطوات.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Aarab',
+        ar: 'مشروعكم مع عراب',
+      },
+      headline: {
+        fr: 'Simple comme un voisinage.',
+        ar: 'بسيط كأنه جوار.',
+      },
+      lead: {
+        fr: 'Quatre étapes, une équipe à un appel.',
+        ar: 'أربع مراحل وفريق على بعد اتصال.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Appeler', ar: 'الاتصال' },
+          description: {
+            fr: '06 80 44 11 52 — nous répondons jusqu’à 19h.',
+            ar: '06 80 44 11 52 — نجيب حتى الساعة 19:00.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Passer au bureau', ar: 'زيارة المكتب' },
+          description: {
+            fr: '96 Av. Mouha Ouhammou Zayani, Wilaya center.',
+            ar: '96 شارع موحا أوحمو الزياني، مركز الولاية.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter les biens', ar: 'معاينة العقارات' },
+          description: {
+            fr: 'Des biens présentés sans mauvaise surprise.',
+            ar: 'عقارات تُعرض دون مفاجآت.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Récupérer les clés', ar: 'استلام المفاتيح' },
+          description: {
+            fr: 'Dossier vérifié et accompagnement jusqu’à la fin.',
+            ar: 'ملف مدقق ومرافقة إلى الغاية.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Des voisins devenus clients.',
+        ar: 'جيران أصبحوا عملاء.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Studio trouvé près de l’université en une journée, dossier rapide et loyer honnête.',
+            ar: 'ستوديو وجدناه قرب الجامعة في يوم وملف سريع وإيجار صادق.',
+          },
+          author: { fr: 'Anas B. (Client démo)', ar: 'أنس ب. (عميل تجريبي)' },
+          context: { fr: 'Location studio · Wilaya center', ar: 'كراء ستوديو · مركز الولاية' },
+        },
+        {
+          quote: {
+            fr: 'T3 vendu à Wilaya center : estimation juste, acheteur sérieux et suivi notarial carré.',
+            ar: 'T3 بيع بمركز الولاية: تقدير عادل ومشترٍ جادّ ومتابعة توثيقية دقيقة.',
+          },
+          author: { fr: 'Zineb H. (Cliente démo)', ar: 'زينب ح. (عميلة تجريبية)' },
+          context: { fr: 'Vente T3 · Tétouan', ar: 'بيع T3 · تطوان' },
+        },
+        {
+          quote: {
+            fr: 'Toujours un vrai contact au 06 80 44 11 52, même après 18h. Impeccable.',
+            ar: 'تواصل حقيقي دائماً على 06 80 44 11 52 حتى بعد 18:00. مثالي.',
+          },
+          author: { fr: 'Hicham O. (Client démo)', ar: 'هشام و. (عميل تجريبي)' },
+          context: { fr: 'Achat maison · Tétouan', ar: 'شراء منزل · تطوان' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: '96 Av. Mouha Ouhammou Zayani · Wilaya center',
+        ar: '96 شارع موحا أوحمو الزياني · مركز الولاية',
+      },
+      headline: {
+        fr: 'Passez nous voir à la Wilaya.',
+        ar: 'مروا علينا بالولاية.',
+      },
+      description: {
+        fr: 'Aarab Agence Immobilière vous attend jusqu’à 19h00 — 06 80 44 11 52.',
+        ar: 'تنتظركم عقار عراب حتى الساعة 19:00 — 06 80 44 11 52.',
+      },
+      image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+    },
+    properties: aarabProperties,
   },
 };
 
