@@ -1,5 +1,12 @@
 import type { ClientConfig } from '../types';
 import {
+  alakariaProperties,
+  appartTetuanProperties,
+  capnordProperties,
+  porTuCasaProperties,
+  respectProperties,
+  znaidiProperties,
+  vipProperties,
   alamaniProperties,
   ainsebaaProperties,
   atlasProperties,
@@ -4456,6 +4463,2954 @@ export const clientConfigs: Record<string, ClientConfig> = {
       image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
     },
     properties: hasnaProperties,
+  },
+
+  'al-akaria': {
+    slug: 'al-akaria',
+    name: 'Al Akaria Développement',
+    arabicName: 'العقارية للتطوير',
+    logoStyle: 'akaria',
+    heroStyle: 'editorial-split',
+    heroCollectionLabel: {
+      fr: 'Développeur immobilier · Casablanca · Depuis 25 ans',
+      ar: 'مطوّر عقاري · الدار البيضاء · منذ 25 سنة',
+    },
+    city: {
+      fr: 'Casablanca',
+      ar: 'الدار البيضاء',
+    },
+    country: {
+      fr: 'Maroc',
+      ar: 'المغرب',
+    },
+    tagline: {
+      fr: 'Experts en développement immobilier',
+      ar: 'خبراء في التطوير العقاري',
+    },
+    description: {
+      fr: 'Bâtisseurs de confiance depuis plus de 25 ans : programmes résidentiels, villas et terrains viabilisés à Casablanca.',
+      ar: 'بنّاؤو الثقة منذ أكثر من 25 سنة: مشاريع سكنية وفيلات وأبقعة مهيأة في الدار البيضاء.',
+    },
+    colors: {
+      primary: '#5A1F2B',
+      primaryText: '#FBF6F0',
+      secondary: '#F6EFE9',
+      surface: '#FFFFFF',
+      surfaceMuted: '#F1E8E1',
+      accent: '#C9A227',
+      accentText: '#2B1418',
+      text: '#241A1C',
+      textMuted: '#6A5A5D',
+      border: '#E4D8D2',
+    },
+    typography: {
+      displayFont: '"Playfair Display", Georgia, serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+    heroImageAlt: {
+      fr: 'Résidence contemporaine développée par Al Akaria Développement à Casablanca',
+      ar: 'إقامة معاصرة أنجزتها العقارية للتطوير في الدار البيضاء',
+    },
+    heroHeadline: {
+      fr: 'Bâtisseurs de confiance',
+      ar: 'بنّاؤو الثقة',
+    },
+    heroHeadlineAccent: {
+      fr: 'depuis plus de 25 ans.',
+      ar: 'منذ أكثر من 25 سنة.',
+    },
+    heroDescription: {
+      fr: 'Al Akaria Développement conçoit et livre des programmes résidentiels à Casablanca : appartements de standing, villas en domaine sécurisé et terrains viabilisés, avec un interlocuteur unique du chantier à la remise des clés.',
+      ar: 'تنجز العقارية للتطوير مشاريع سكنية بالدار البيضاء: شقق راقية وفيلات في مجمعات مؤمّنة وأبقعة مهيأة، مع مخاطب واحد من الورشة إلى تسليم المفاتيح.',
+    },
+    heroPrimaryCta: {
+      fr: 'Découvrir nos programmes',
+      ar: 'اكتشفوا مشاريعنا',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 701 213 055',
+    whatsapp: '+212 701 213 055',
+    email: 'contact@alakaria-demo.elarque.ma',
+    address: {
+      fr: 'Boutique Next House, Bd des Clubs, Casablanca 20250',
+      ar: 'متجر نيكست هاوس، شارع الأندية، الدار البيضاء 20250',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 18h30 (Lun – Sam)',
+      ar: 'مفتوح · يغلق على الساعة 18:30 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Al Akaria Développement · Bd des Clubs, Casablanca',
+        ar: 'العقارية للتطوير · شارع الأندية، الدار البيضاء',
+      },
+      headline: {
+        fr: 'Experts en développement immobilier, du terrain au programme livré.',
+        ar: 'خبراء في التطوير العقاري، من الأرض إلى المشروع المسلَّم.',
+      },
+      lead: {
+        fr: 'Bâtisseurs de confiance depuis plus de 25 ans, nous pilotons chaque opération avec la même exigence : tenir le programme, la qualité et la parole donnée.',
+        ar: 'بنّاؤو الثقة منذ أكثر من 25 سنة، ندير كل عملية بنفس المعيار: الالتزام بالبرنامج والجودة والوعد المَعطى.',
+      },
+      body: {
+        fr: 'Implantée à la Boutique Next House du Bd des Clubs, Al Akaria Développement accompagne acquéreurs et familles à travers Casablanca : sélections de terrains, conception, chantier, finitions et livraison. Note de 4,6★ sur Google et une communauté de 39 K fidèles témoignent d’une relation de confiance entretenue année après année.',
+        ar: 'من مقرها بمتجر نيكست هاوس بشارع الأندية، ترافق العقارية للتطوير المشترين والعائلات عبر الدار البيضاء: اختيار الأراضي والتصميم والورشة والتشطيبات والتسليم. تقييم 4.6★ على جوجل ومجتمع من 39 ألف متابع يشهدان بعلاقة ثقة تُصان سنة بعد سنة.',
+      },
+      mainImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      secondaryImage: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+      ctaLabel: {
+        fr: 'Notre méthode de développement',
+        ar: 'منهجية تطويرنا',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Explorer nos programmes',
+      ar: 'استكشفوا مشاريعنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Appartements, villas, maisons et terrains : filtrez notre portefeuille casablancais.',
+      ar: 'شقق وفيلات ومنازل وأبقعة: صفّوا محفظتنا بالدار البيضاء.',
+    },
+    categories: [
+      {
+        id: 'akaria-cat-apartments',
+        filterType: 'apartment',
+        title: {
+          fr: 'Appartements & Penthouses',
+          ar: 'شقق وبنتهاوس',
+        },
+        subtitle: {
+          fr: 'Bd des Clubs & Casablanca Finance City',
+          ar: 'شارع الأندية والقطب المالي',
+        },
+        image: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+        countLabel: {
+          fr: 'Neuf & livré',
+          ar: 'جديد ومسلَّم',
+        },
+      },
+      {
+        id: 'akaria-cat-villas',
+        filterType: 'villa',
+        title: {
+          fr: 'Villas en domaine',
+          ar: 'فيلات في مجمعات',
+        },
+        subtitle: {
+          fr: 'Bouskoura & Dar Bouazza',
+          ar: 'بوسكورة ودار بوعزة',
+        },
+        image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+        countLabel: {
+          fr: 'Domaines sécurisés',
+          ar: 'مجمعات مؤمّنة',
+        },
+      },
+      {
+        id: 'akaria-cat-land',
+        filterType: 'land',
+        title: {
+          fr: 'Maisons & Terrains',
+          ar: 'منازل وأبقعة',
+        },
+        subtitle: {
+          fr: 'Gauthier & Dar Bouazza',
+          ar: 'غوتيي ودار بوعزة',
+        },
+        image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+        countLabel: {
+          fr: 'Titres vérifiés',
+          ar: 'رسوم مدققة',
+        },
+      },
+      {
+        id: 'akaria-cat-all',
+        filterType: 'all',
+        title: {
+          fr: 'Tout le portefeuille',
+          ar: 'كل المحفظة',
+        },
+        subtitle: {
+          fr: 'Vente & location · Casablanca',
+          ar: 'بيع وكراء · الدار البيضاء',
+        },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: {
+          fr: '6 biens en démo',
+          ar: '6 عقارات تجريبية',
+        },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Trois adresses Al Akaria',
+      ar: 'ثلاثة عناوين من العقارية',
+    },
+    signatureSubtitle: {
+      fr: 'Les programmes du moment, de la résidence neuve au domaine privé.',
+      ar: 'مشاريع اللحظة، من الإقامة الجديدة إلى المجمع الخاص.',
+    },
+    signatureSlugs: [
+      'appartement-t3-next-house-clubs',
+      'villa-domaine-al-akaria-bouskoura',
+      'penthouse-al-akaria-cfc',
+    ],
+    about: {
+      title: {
+        fr: 'Bâtisseurs de confiance depuis plus de 25 ans',
+        ar: 'بنّاؤو الثقة منذ أكثر من 25 سنة',
+      },
+      lead: {
+        fr: 'Al Akaria Développement est un développeur immobilier casablancais noté 4,6★ par ses clients sur Google.',
+        ar: 'العقارية للتطوير مطوّر عقاري بالدار البيضاء حصل على تقييم 4.6★ من عملائه على جوجل.',
+      },
+      body: {
+        fr: 'Depuis plus de vingt-cinq ans, nous concevons et livrons des programmes résidentiels à Casablanca : sélection des terrains, conception, chantier, finitions et remise des clés. Notre boutique du Bd des Clubs reste ouverte six jours sur sept pour écouter les familles, présenter les dossiers techniques et suivre chaque acquisition jusqu’au notaire.',
+        ar: 'منذ أكثر من خمس وعشرين سنة، نصمم ونسلّم مشاريع سكنية بالدار البيضاء: اختيار الأراضي والتصميم والورشة والتشطيبات وتسليم المفاتيح. يبقى مكتبنا بشارع الأندية مفتوحاً ستة أيام في الأسبوع لاستماع العائلات وعرض الملفات التقنية ومتابعة كل اقتناء إلى غاية الموثق.',
+      },
+      values: {
+        fr: [
+          'Note 4,6★ sur Google · 14 avis (réel)',
+          'Bâtisseurs de confiance depuis plus de 25 ans (réel)',
+          'Boutique Next House, Bd des Clubs — ouvert jusqu’à 18h30',
+        ],
+        ar: [
+          'تقييم 4.6★ على جوجل · 14 تقييماً (فعلي)',
+          'بنّاؤو الثقة منذ أكثر من 25 سنة (فعلي)',
+          'متجر نيكست هاوس، شارع الأندية — مفتوح حتى 18:30',
+        ],
+      },
+      stats: [
+        {
+          value: '4,6★',
+          label: {
+            fr: 'Note Google · 14 avis (réel)',
+            ar: 'تقييم جوجل · 14 تقييماً (فعلي)',
+          },
+        },
+        {
+          value: '25+',
+          label: {
+            fr: 'Années de confiance (réel)',
+            ar: 'سنة من الثقة (فعلي)',
+          },
+        },
+        {
+          value: '39K',
+          label: {
+            fr: 'Abonnés Google (réel)',
+            ar: 'متابعون على جوجل (فعلي)',
+          },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Al Akaria',
+      ar: 'منهجية العقارية للتطوير',
+    },
+    advantagesSubtitle: {
+      fr: 'Un développeur unique, du terrain sélectionné à la remise des clés.',
+      ar: 'مطوّر واحد، من الأرض المنتقاة إلى تسليم المفاتيح.',
+    },
+    advantages: [
+      {
+        id: 'terrain',
+        icon: 'compass',
+        title: {
+          fr: 'Sélection des terrains',
+          ar: 'اختيار الأراضي',
+        },
+        description: {
+          fr: 'Emplacement, viabilisation et titre foncier vérifiés avant chaque lancement de programme.',
+          ar: 'الموقع والتهيئة والرسم العقاري مدقَّقة قبل إطلاق كل مشروع.',
+        },
+      },
+      {
+        id: 'chantier',
+        icon: 'shield',
+        title: {
+          fr: 'Chantier tenu',
+          ar: 'ورشة منضبطة',
+        },
+        description: {
+          fr: 'Calendrier de livraison annoncé et suivi, avec des partenaires constructeurs éprouvés.',
+          ar: 'جدول تسليم معلن ومتتبع، مع شركاء بناء موثوقين.',
+        },
+      },
+      {
+        id: 'qualite',
+        icon: 'landmark',
+        title: {
+          fr: 'Qualité livrée',
+          ar: 'جودة التسليم',
+        },
+        description: {
+          fr: 'Finitions contrôlées, prestations décrites au dossier et garanties après livraison.',
+          ar: 'تشطيبات مراقبة وتجهيزات موثقة وضمانات بعد التسليم.',
+        },
+      },
+      {
+        id: 'suivi',
+        icon: 'key',
+        title: {
+          fr: 'Interlocuteur unique',
+          ar: 'مخاطب واحد',
+        },
+        description: {
+          fr: 'Un seul contact du Bd des Clubs jusqu’au notaire, joignable au 0701 213 055.',
+          ar: 'مخاطب واحد من شارع الأندية إلى الموثق، متاح على الرقم 0701 213 055.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Casablanca',
+        ar: 'أسلوب الحياة · الدار البيضاء',
+      },
+      headline: {
+        fr: 'Du Bd des Clubs aux jardins de Bouskoura.',
+        ar: 'من شارع الأندية إلى حدائق بوسكورة.',
+      },
+      lead: {
+        fr: 'Nos programmes s’inscrivent dans les quartiers qui font le quotidien casablancais : commerces du Maârif, calme résidentiel de Gauthier, front de mer de Dar Bouazza et le domaine boisé de Bouskoura.',
+        ar: 'تستقر مشاريعنا في الأحياء التي تصنع الحياة اليومية بالدار البيضاء: محلات المعاريف وهدوء غوتيي وواجهة دار بوعزة وضيعات بوسكورة الخضراء.',
+      },
+      mainImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      highlights: [
+        {
+          title: {
+            fr: 'Bd des Clubs & Maârif',
+            ar: 'شارع الأندية والمعاريف',
+          },
+          description: {
+            fr: 'Boutique Next House, écoles, commerces et artères principales à quelques minutes.',
+            ar: 'متجر نيكست هاوس ومدارس ومحلات وشوارع رئيسية على بعد دقائق.',
+          },
+        },
+        {
+          title: {
+            fr: 'Bouskoura & Dar Bouazza',
+            ar: 'بوسكورة ودار بوعزة',
+          },
+          description: {
+            fr: 'Domaines fermés, jardins privés, golfs et air pur à vingt minutes de la ville.',
+            ar: 'مجمعات مغلقة وحدائق خاصة وملاعب غولف وهواء نقي على بعد عشرين دقيقة.',
+          },
+        },
+        {
+          title: {
+            fr: 'Casablanca Finance City',
+            ar: 'القطب المالي للدار البيضاء',
+          },
+          description: {
+            fr: 'Tours résidentielles face au grand parc, à proximité du centre des affaires.',
+            ar: 'أبراج سكنية مقابل الحديقة الكبرى وقرباً من مركز الأعمال.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet Al Akaria',
+        ar: 'مشروعكم مع العقارية',
+      },
+      headline: {
+        fr: 'Du premier échange à la remise des clés.',
+        ar: 'من أول تواصل إلى تسليم المفاتيح.',
+      },
+      lead: {
+        fr: 'Quatre étapes claires pour bâtir votre projet en confiance.',
+        ar: 'أربع مراحل واضحة لبناء مشروعكم بثقة.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: {
+            fr: 'Échanger en boutique',
+            ar: 'لقاء في المكتب',
+          },
+          description: {
+            fr: 'Rendez-vous à la Boutique Next House, Bd des Clubs, ou appelez le 0701 213 055.',
+            ar: 'موعد في متجر نيكست هاوس بشارع الأندية أو اتصلوا بالرقم 0701 213 055.',
+          },
+        },
+        {
+          number: '02',
+          title: {
+            fr: 'Choisir votre programme',
+            ar: 'اختيار مشروعكم',
+          },
+          description: {
+            fr: 'Appartement neuf, villa en domaine ou terrain : nous cadrons budget, surface et calendrier.',
+            ar: 'شق جديدة أو فيلا في مجمع أو بقعة: نحدد الميزانية والمساحة والجدول.',
+          },
+        },
+        {
+          number: '03',
+          title: {
+            fr: 'Visiter sur place',
+            ar: 'المعاينة الميدانية',
+          },
+          description: {
+            fr: 'Découverte du bien, du chantier et de l’environnement, avec le dossier technique complet.',
+            ar: 'معاينة العقار والورشة والمحيط مع الملف التقني الكامل.',
+          },
+        },
+        {
+          number: '04',
+          title: {
+            fr: 'Concrétiser & livrer',
+            ar: 'الإتمام والتسليم',
+          },
+          description: {
+            fr: 'Réservation, suivi notarial, contrôle des finitions et remise des clés.',
+            ar: 'الحجز والمتابعة التوثيقية وضبط التشطيبات وتسليم المفاتيح.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Une confiance renouvelée, acquisition après acquisition.',
+        ar: 'ثقة تتجدد، اقتناء بعد اقتناء.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Nous avons signé notre T3 Next House après une seule visite. Le dossier technique était clair et le suivi du chantier, régulier jusqu’à la remise des clés.',
+            ar: 'وقعنا شقتنا T3 في نيكست هاوس بعد زيارة واحدة. كان الملف التقني واضحاً ومتابعة الورشة منتظمة إلى غاية تسليم المفاتيح.',
+          },
+          author: {
+            fr: 'Youssef & Imane R. (Clients démo)',
+            ar: 'يوسف وإيمان ر. (عميلان تجريبيان)',
+          },
+          context: {
+            fr: 'Achat T3 · Bd des Clubs',
+            ar: 'شراء T3 · شارع الأندية',
+          },
+        },
+        {
+          quote: {
+            fr: 'La villa de Bouskoura livrée exactement comme présentée : jardin, piscine et finitions. Une équipe joignable même après la signature.',
+            ar: 'سُلِّمت فيلا بوسكورة تماماً كما عُرضت: حديقة ومسبح وتشطيبات. فريق متاح حتى بعد التوقيع.',
+          },
+          author: {
+            fr: 'Nabil E. (Client démo)',
+            ar: 'نبيل إ. (عميل تجريبي)',
+          },
+          context: {
+            fr: 'Acquisition villa · Bouskoura',
+            ar: 'اقتناء فيلا · بوسكورة',
+          },
+        },
+        {
+          quote: {
+            fr: 'Le titre foncier du terrain de Dar Bouazza a été vérifié rapidement et les études coordonnées par Al Akaria nous ont fait gagner un temps précieux.',
+            ar: 'تم التحقق من الرسم العقاري لبقعة دار بوعزة بسرعة وأنسقت معه دراسات أدت لنا وقتاً ثميناً.',
+          },
+          author: {
+            fr: 'Salma B. (Cliente démo)',
+            ar: 'سالمة ب. (عميلة تجريبية)',
+          },
+          context: {
+            fr: 'Achat terrain · Dar Bouazza',
+            ar: 'شراء بقعة · دار بوعزة',
+          },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'Boutique Next House · Bd des Clubs',
+        ar: 'متجر نيكست هاوس · شارع الأندية',
+      },
+      headline: {
+        fr: 'Parlons de votre projet à Casablanca.',
+        ar: 'لنتحدث عن مشروعكم في الدار البيضاء.',
+      },
+      description: {
+        fr: 'Al Akaria Développement vous accueille jusqu’à 18h30 ou vous répond au 0701 213 055.',
+        ar: 'ترحب بكم العقارية للتطوير حتى الساعة 18:30 أو تجيبكم على الرقم 0701 213 055.',
+      },
+      image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+    },
+    properties: alakariaProperties,
+  },
+
+  'vip-properties': {
+    slug: 'vip-properties',
+    name: 'VIP Properties',
+    arabicName: 'في بي بروبرتيز',
+    logoStyle: 'vip',
+    heroStyle: 'cinematic',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Tétouan · Martil · Cabo Negro',
+      ar: 'وكالة عقارية · تطوان · مرتيل · كابو نيغرو',
+    },
+    city: {
+      fr: 'Tétouan',
+      ar: 'تطوان',
+    },
+    country: {
+      fr: 'Maroc',
+      ar: 'المغرب',
+    },
+    tagline: {
+      fr: 'Agence immobilière à Tétouan',
+      ar: 'وكالة عقارية بتطوان',
+    },
+    description: {
+      fr: 'VIP Properties accompagne acheteurs, vendeurs et locataires sur Tétouan, Martil, Cabo Negro, M’Diq et Fnidec.',
+      ar: 'ترافق VIP Properties المشترين والبائعين والمستأجرين في تطوان ومرتيل وكابو نيغرو ومضيق وفنيدق.',
+    },
+    colors: {
+      primary: '#14484F',
+      primaryText: '#F4F9F9',
+      secondary: '#EEF5F5',
+      surface: '#FFFFFF',
+      surfaceMuted: '#E7F0F0',
+      accent: '#D98E3B',
+      accentText: '#22140A',
+      text: '#132225',
+      textMuted: '#4E6164',
+      border: '#D5E2E2',
+    },
+    typography: {
+      displayFont: '"Cormorant Garamond", Georgia, serif',
+      bodyFont: '"Manrope", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+    heroImageAlt: {
+      fr: 'Appartement avec vue sur la baie proposé par VIP Properties à Tétouan',
+      ar: 'شقة بإطلالة على الخليج تقدمها VIP Properties بتطوان',
+    },
+    heroHeadline: {
+      fr: 'L’immobilier à Tétouan,',
+      ar: 'العقار في تطوان،',
+    },
+    heroHeadlineAccent: {
+      fr: 'avec vue sur la baie.',
+      ar: 'بإطلالة على الخليج.',
+    },
+    heroDescription: {
+      fr: 'VIP Properties, agence immobilière à Tétouan : appartements vue mer, villas à Cabo Negro, maisons à M’Diq et terrains à Fnidec — de la Médina au front de mer.',
+      ar: 'VIP Properties، وكالة عقارية بتطوان: شقق بإطلالة بحرية وفيلات بكابو نيغرو ومنازل بمضيق وأبقعة بفنيدق — من المدينة العتيقة إلى الواجهة البحرية.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir nos biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 5 39 00 00 06',
+    whatsapp: '+212 6 00 00 00 06',
+    email: 'contact@vipproperties-demo.elarque.ma',
+    address: {
+      fr: 'N 6, appa 6, Av. Abdelkhalek Torres, Tétouan 94000',
+      ar: 'رقم 6، شقة 6، شارع عبد الخالق طوروس، تطوان 94000',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 20h00 (Lun – Sam)',
+      ar: 'مفتوح · يغلق على الساعة 20:00 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'VIP Properties · Av. Abdelkhalek Torres, Tétouan',
+        ar: 'في بي بروبرتيز · شارع عبد الخالق طوروس، تطوان',
+      },
+      headline: {
+        fr: 'Une agence ancrée à Tétouan, tournée vers la baie.',
+        ar: 'وكالة متجذرة في تطوان، موجَّهة نحو الخليج.',
+      },
+      lead: {
+        fr: 'De la Médina classée aux résidences de Martil et Cabo Negro, nous connaissons chaque rue, chaque résidence et chaque valeur du Nord.',
+        ar: 'من المدينة العتيقة إلى إقامات مرتيل وكابو نيغرو، نعرف كل شارع وكل إقامة وكل قيمة في الشمال.',
+      },
+      body: {
+        fr: 'Installée au N 6 de l’avenue Abdelkhalek Torres, VIP Properties couvre la vente, la location et le conseil foncier sur Tétouan et sa côte : visites organisées, dossiers préparés et coordination notariale jusqu’à la signature. Note de 3,8★ sur Google et 27 avis témoignent d’une relation suivie avec nos clients du Nord.',
+        ar: 'من مقرها بالرقم 6 من شارع عبد الخالق طوروس، تغطي VIP Properties البيع والكراء والاستشارات العقارية في تطوان وساحلها: زيارات منظمة وملفات معدّة وتنسيق توثيقي إلى غاية التوقيع. تقييم 3.8★ على جوجل و27 تقييماً يشهدان بعلاقة متابعة مع عملائنا في الشمال.',
+      },
+      mainImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      ctaLabel: {
+        fr: 'Notre secteur, notre méthode',
+        ar: 'منطقتنا ومنهجيتنا',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Explorer par secteur',
+      ar: 'استكشاف حسب المنطقة',
+    },
+    categoriesSubtitle: {
+      fr: 'Filtrez nos biens entre Tétouan, la côte et l’arrière-pays.',
+      ar: 'صفّوا عقاراتنا بين تطوان والساحل والمناطق الداخلية.',
+    },
+    categories: [
+      {
+        id: 'vip-cat-apartments',
+        filterType: 'apartment',
+        title: {
+          fr: 'Appartements & Penthouses',
+          ar: 'شقق وبنتهاوس',
+        },
+        subtitle: {
+          fr: 'Martil & Tétouan Centre',
+          ar: 'مرتيل ووسط تطوان',
+        },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: {
+          fr: 'Vue mer & centre',
+          ar: 'إطلالة بحرية ووسط المدينة',
+        },
+      },
+      {
+        id: 'vip-cat-villas',
+        filterType: 'villa',
+        title: {
+          fr: 'Villas & Domaines',
+          ar: 'فيلات ومجمعات',
+        },
+        subtitle: {
+          fr: 'Cabo Negro & M’Diq',
+          ar: 'كابو نيغرو ومضيق',
+        },
+        image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+        countLabel: {
+          fr: 'Piscines & jardins',
+          ar: 'مسابح وحدائق',
+        },
+      },
+      {
+        id: 'vip-cat-houses',
+        filterType: 'house',
+        title: {
+          fr: 'Maisons & Terrains',
+          ar: 'منازل وأبقعة',
+        },
+        subtitle: {
+          fr: 'M’Diq & Fnidec',
+          ar: 'مضيق وفنيدق',
+        },
+        image: '/src/assets/images/prestige_routecasa_villa_1796908501894.jpg',
+        countLabel: {
+          fr: 'Familial & constructible',
+          ar: 'عائلية وقابلة للبناء',
+        },
+      },
+      {
+        id: 'vip-cat-all',
+        filterType: 'all',
+        title: {
+          fr: 'Tous nos biens',
+          ar: 'كل عقاراتنا',
+        },
+        subtitle: {
+          fr: 'Vente & location · Tétouan',
+          ar: 'بيع وكراء · تطوان',
+        },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: {
+          fr: '6 biens en démo',
+          ar: '6 عقارات تجريبية',
+        },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection VIP à Tétouan',
+      ar: 'اختيار VIP في تطوان',
+    },
+    signatureSubtitle: {
+      fr: 'Trois adresses du moment, de la plage à la Médina.',
+      ar: 'ثلاثة عناوين للحظة، من الشاطئ إلى المدينة العتيقة.',
+    },
+    signatureSlugs: [
+      'appartement-mer-martil-vip',
+      'villa-cabo-negro-vip',
+      'appartement-centre-tetouan-vip',
+    ],
+    about: {
+      title: {
+        fr: 'Votre agence immobilière à Tétouan',
+        ar: 'وكالتكم العقارية بتطوان',
+      },
+      lead: {
+        fr: 'VIP Properties est notée 3,8★ par 27 clients sur Google et reçue à l’avenue Abdelkhalek Torres.',
+        ar: 'تحصل VIP Properties على تقييم 3.8★ من 27 عميلاً على جوجل ويُستقبل بشارع عبد الخالق طوروس.',
+      },
+      body: {
+        fr: 'Notre équipe suit chaque dossier de bout en bout : estimation, mise en valeur du bien, visites, offre, coordination notariale et remise des clés. Spécialistes du marché nordiste, nous travaillons aussi bien avec les familles qu’avec les investisseurs de la côte, à Tétouan comme à Martil, M’Diq et Fnidec.',
+        ar: 'يتابع فريقنا كل ملف من البداية إلى النهاية: التقييم وعرض العقار والزيارات والعروض والتنسيق التوثيقي وتسليم المفاتيح. متخصصون في سوق الشمال، نعمل مع العائلات والمستثمرين الساحليين، في تطوان ومرتيل ومضيق وفنيدق.',
+      },
+      values: {
+        fr: [
+          'Note 3,8★ sur Google · 27 avis (réel)',
+          'Av. Abdelkhalek Torres, Tétouan 94000 (réel)',
+          'Ouvert jusqu’à 20h00, six jours sur sept',
+        ],
+        ar: [
+          'تقييم 3.8★ على جوجل · 27 تقييماً (فعلي)',
+          'شارع عبد الخالق طوروس، تطوان 94000 (فعلي)',
+          'مفتوح حتى الساعة 20:00، ستة أيام في الأسبوع',
+        ],
+      },
+      stats: [
+        {
+          value: '3,8★',
+          label: {
+            fr: 'Note Google · 27 avis (réel)',
+            ar: 'تقييم جوجل · 27 تقييماً (فعلي)',
+          },
+        },
+        {
+          value: '20h',
+          label: {
+            fr: 'Ouverture jusqu’à (réel)',
+            ar: 'الفتح حتى (فعلي)',
+          },
+        },
+        {
+          value: '6',
+          label: {
+            fr: 'Biens en démonstration',
+            ar: 'عقارات تجريبية',
+          },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode VIP Properties',
+      ar: 'منهجية VIP Properties',
+    },
+    advantagesSubtitle: {
+      fr: 'Un accompagnement complet sur le marché de Tétouan et de sa côte.',
+      ar: 'مرافقة كاملة في سوق تطوان وساحلها.',
+    },
+    advantages: [
+      {
+        id: 'estimation',
+        icon: 'compass',
+        title: {
+          fr: 'Estimation juste',
+          ar: 'تقييم دقيق',
+        },
+        description: {
+          fr: 'Analyse des transactions comparables par quartier, étage et vue à Tétouan et Martil.',
+          ar: 'تحليل المعاملات المقارنة حسب الحي والطابق والإطلالة في تطوان ومرتيل.',
+        },
+      },
+      {
+        id: 'visites',
+        icon: 'key',
+        title: {
+          fr: 'Visites organisées',
+          ar: 'زيارات منظمة',
+        },
+        description: {
+          fr: 'Rendez-vous planifiés du lundi au samedi jusqu’à 20h, y compris en fin de journée.',
+          ar: 'مواعيد منظمة من الاثنين إلى السبت حتى الساعة 20:00، بما في ذلك في نهاية اليوم.',
+        },
+      },
+      {
+        id: 'notaire',
+        icon: 'landmark',
+        title: {
+          fr: 'Suivi notarial',
+          ar: 'متابعة توثيقية',
+        },
+        description: {
+          fr: 'Dossiers vérifiés et coordination avec les études notariales de Tétouan jusqu’à l’acte.',
+          ar: 'ملفات مدققة وتنسيق مع مكاتب التوثيق بتطوان إلى غاية العقد.',
+        },
+      },
+      {
+        id: 'gestion',
+        icon: 'shield',
+        title: {
+          fr: 'Location & gestion',
+          ar: 'الكراء والتدبير',
+        },
+        description: {
+          fr: 'Sélection des locataires, baux et encaissements pour les biens de la côte.',
+          ar: 'اختيار المستأجرين والعقود والتحصيل لعقارات الساحل.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Tétouan',
+        ar: 'أسلوب الحياة · تطوان',
+      },
+      headline: {
+        fr: 'Entre Médina andalouse, plage de Martil et montagnes du Rif.',
+        ar: 'بين الأندلسية القديمة وشاطئ مرتيل وجبال الريف.',
+      },
+      lead: {
+        fr: 'Tétouan et sa côte offrent un équilibre rare : patrimoine vivant, stations balnéaires et villages de montagne à quelques minutes.',
+        ar: 'توفر تطوان وساحلها توازناً نادراً: تراث حي ومنتجعات ساحلية وقرى جبلية على بعد دقائق.',
+      },
+      mainImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      highlights: [
+        {
+          title: {
+            fr: 'Martil & la baie',
+            ar: 'مرتيل والخليج',
+          },
+          description: {
+            fr: 'Plage surveillée, promenade, cafés et résidences en front de mer.',
+            ar: 'شاطئ مراقب وممشى ومطاعم وإقامات على الواجهة البحرية.',
+          },
+        },
+        {
+          title: {
+            fr: 'Cabo Negro & M’Diq',
+            ar: 'كابو نيغرو ومضيق',
+          },
+          description: {
+            fr: 'Domaines privés, golfs et stations balnéaires entre Tétouan et Fnidec.',
+            ar: 'ضيعات خاصة وملاعب غولف ومنتجعات بين تطوان وفنيدق.',
+          },
+        },
+        {
+          title: {
+            fr: 'Médina de Tétouan',
+            ar: 'مدينة تطوان العتيقة',
+          },
+          description: {
+            fr: 'Patrimoine mondial UNESCO, artisanat andalou et ruelles historiques.',
+            ar: 'تراث عالمي لليونسكو وحرف أندلسية وأزقة تاريخية.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec VIP',
+        ar: 'مشروعكم مع VIP',
+      },
+      headline: {
+        fr: 'Un parcours clair, de l’estimation à la signature.',
+        ar: 'مسار واضح من التقييم إلى التوقيع.',
+      },
+      lead: {
+        fr: 'Quatre étapes pour vendre, acheter ou louer sereinement à Tétouan.',
+        ar: 'أربع مراحل للبيع أو الشراء أو الكراء بثقة في تطوان.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: {
+            fr: 'Nous rencontrer',
+            ar: 'لقاء بنا',
+          },
+          description: {
+            fr: 'Au N 6 de l’avenue Abdelkhalek Torres ou par téléphone jusqu’à 20h.',
+            ar: 'بالرقم 6 من شارع عبد الخالق طوروس أو عبر الهاتف حتى الساعة 20:00.',
+          },
+        },
+        {
+          number: '02',
+          title: {
+            fr: 'Estimer et préparer',
+            ar: 'التقييم والإعداد',
+          },
+          description: {
+            fr: 'Estimation documentée, photos et dossier complet du bien.',
+            ar: 'تقييم موثق وصور وملف كامل للعقار.',
+          },
+        },
+        {
+          number: '03',
+          title: {
+            fr: 'Visiter et négocier',
+            ar: 'المعاينة والتفاوض',
+          },
+          description: {
+            fr: 'Visites organisées et offre encadrée par les références du secteur.',
+            ar: 'زيارات منظمة وعرض مبني على مراجعات المنطقة.',
+          },
+        },
+        {
+          number: '04',
+          title: {
+            fr: 'Signer et livrer',
+            ar: 'التوقيع والتسليم',
+          },
+          description: {
+            fr: 'Coordination notariale, acte et remise des clés accompagnées.',
+            ar: 'التنسيق التوثيقي والعقد وتسليم المفاتيح مع المرافقة.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Des clients du Nord qui nous recommandent.',
+        ar: 'عملاء من الشمال يوصون بنا.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Bon travail et très bons services : notre appartement à Martil a été vendu dans les délais, avec un dossier notarial bien préparé.',
+            ar: 'عمل جيد وخدمات ممتازة: بيعت شقتنا في مرتيل في الآجال مع ملف توثيقي معدّ جيداً.',
+          },
+          author: {
+            fr: 'Mohamed Y. (Client démo)',
+            ar: 'محمد ي. (عميل تجريبي)',
+          },
+          context: {
+            fr: 'Vente T3 · Martil',
+            ar: 'بيع T3 · مرتيل',
+          },
+        },
+        {
+          quote: {
+            fr: 'Réactivité et professionnalisme du début à la fin. Je recommande VIP Properties pour un achat à Tétouan.',
+            ar: 'سرعة ومهنية من البداية إلى النهاية. أوصي بـ VIP Properties للشراء بتطوان.',
+          },
+          author: {
+            fr: 'L’Espoir (Client démo)',
+            ar: 'الأمل (عميل تجريبي)',
+          },
+          context: {
+            fr: 'Achat maison · Tétouan',
+            ar: 'شراء منزل · تطوان',
+          },
+        },
+        {
+          quote: {
+            fr: 'Nous cherchions une villa à Cabo Negro : les visites étaient bien organisées et les informations claires à chaque étape.',
+            ar: 'كنا نبحث عن فيلا بكابو نيغرو: كانت الزيارات منظمة والمعلومات واضحة في كل خطوة.',
+          },
+          author: {
+            fr: 'Amine L. (Client démo)',
+            ar: 'أمين ل. (عميل تجريبي)',
+          },
+          context: {
+            fr: 'Acquisition villa · Cabo Negro',
+            ar: 'اقتناء فيلا · كابو نيغرو',
+          },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'Av. Abdelkhalek Torres · Tétouan',
+        ar: 'شارع عبد الخالق طوروس · تطوان',
+      },
+      headline: {
+        fr: 'Parlons de votre projet immobilier à Tétouan.',
+        ar: 'لنتحدث عن مشروعكم العقاري في تطوان.',
+      },
+      description: {
+        fr: 'VIP Properties vous reçoit au N 6, appa 6, jusqu’à 20h00, ou vous répond par téléphone et WhatsApp.',
+        ar: 'تستقبلكم VIP Properties بالرقم 6، شقة 6، حتى الساعة 20:00، أو تجيبكم عبر الهاتف والواتساب.',
+      },
+      image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+    },
+    properties: vipProperties,
+  },
+
+  'cap-nord': {
+    slug: 'cap-nord',
+    name: 'Cap Nord Property',
+    arabicName: 'كاب نور بروبرتيز',
+    logoStyle: 'sun',
+    heroStyle: 'editorial-split',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Tétouan · M’Diq · Cabo Negro',
+      ar: 'وكالة عقارية · تطوان · مضيق · كابو نيغرو',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'Agence immobilière du Nord',
+      ar: 'وكالة عقارية في الشمال',
+    },
+    description: {
+      fr: 'Cap Nord Property accompagne vendeurs, acheteurs et propriétaires sur Tétouan, M’Diq, Martil et Cabo Negro.',
+      ar: 'ترافق Cap Nord Property البائعين والمشترين والملّاك في تطوان ومضيق ومرتيل وكابو نيغرو.',
+    },
+    colors: {
+      primary: '#153E5C',
+      primaryText: '#F5F9FC',
+      secondary: '#EDF2F6',
+      surface: '#FFFFFF',
+      surfaceMuted: '#E8EFF4',
+      accent: '#D8A45C',
+      accentText: '#221709',
+      text: '#101C26',
+      textMuted: '#4E6272',
+      border: '#D9E2EA',
+    },
+    typography: {
+      displayFont: '"Cormorant Garamond", Georgia, serif',
+      bodyFont: '"Manrope", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+    heroImageAlt: {
+      fr: 'Villa avec piscine proposée par Cap Nord Property à M’Diq',
+      ar: 'فيلا بمسبح تقدمها Cap Nord Property في مضيق',
+    },
+    heroHeadline: {
+      fr: 'Votre projet au Nord,',
+      ar: 'مشروعكم في الشمال،',
+    },
+    heroHeadlineAccent: {
+      fr: 'mené jusqu’au bout.',
+      ar: 'يُنجز إلى آخره.',
+    },
+    heroDescription: {
+      fr: 'Cap Nord Property vend, achète et gère vos biens de Tétouan à M’Diq : estimation sérieuse, visites organisées, et un accompagnement qui continue même après la vente, y compris pour le rapatriement des fonds.',
+      ar: 'تبيع Cap Nord Property وتدير عقاراتكم من تطوان إلى مضيق: تقييم جاد وزيارات منظمة، ومرافقة تستمر بعد البيع، بما في ذلك إعادة تحويل الأموال.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir nos biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 5 39 00 00 07',
+    whatsapp: '+212 6 00 00 00 07',
+    email: 'contact@capnord-demo.elarque.ma',
+    address: {
+      fr: 'Tétouan — adresse de démonstration (Agence réelle)',
+      ar: 'تطوان — عنوان تجريبي (وكالة حقيقية)',
+    },
+    workingHours: {
+      fr: 'Lun – Sam : 09h00 – 18h30',
+      ar: 'الإثنين – السبت: 09:00 – 18:30',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Cap Nord Property · Tétouan',
+        ar: 'كاب نور بروبرتيز · تطوان',
+      },
+      headline: {
+        fr: 'La confiance d’abord, la transaction ensuite.',
+        ar: 'الثقة أولاً، ثم الصفقة.',
+      },
+      lead: {
+        fr: 'Une agence du Nord reconnue pour son sérieux : nos clients nous recommandent pour leur professionnalisme et leur courtoisie.',
+        ar: 'وكالة في الشمال مشهورة بالجدية: يوصينا عملاؤنا لمهنيتهم ولطفهم.',
+      },
+      body: {
+        fr: 'Spécialistes du marché de Tétouan et de sa côte, nous suivons chaque vente de la visite jusqu’au notaire — et au-delà. Cap Nord Property a notamment accompagné des vendeurs dans le rapatriement de leurs fonds après la signature, bien que notre intérêt dans la vente soit alors terminé. Une relation qui dure, note de 3,9★ sur Google.',
+      ar: 'متخصصون في سوق تطوان وساحلها، نتابع كل بيع من الزيارة إلى الموثق — وما بعده. رافقت Cap Nord Property بائعين في إعادة تحويل أموالهم بعد التوقيع، رغم أن مصلحتنا في الصفقة تكون قد انتهت. علاقة تدوم، وتقييم 3.9★ على جوجل.',
+      },
+      mainImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      secondaryImage: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+      ctaLabel: {
+        fr: 'Notre engagement',
+        ar: 'التزامنا',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Explorer nos biens',
+      ar: 'استكشفوا عقاراتنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Vente et location entre Tétouan, la côte et M’Diq.',
+      ar: 'بيع وكراء بين تطوان والساحل ومضيق.',
+    },
+    categories: [
+      {
+        id: 'capnord-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas & Domaines', ar: 'فيلات ومجمعات' },
+        subtitle: { fr: 'M’Diq & Cabo Negro', ar: 'مضيق وكابو نيغرو' },
+        image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+        countLabel: { fr: 'Piscines & jardins', ar: 'مسابح وحدائق' },
+      },
+      {
+        id: 'capnord-cat-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements', ar: 'شقق' },
+        subtitle: { fr: 'Martil & Tétouan', ar: 'مرتيل وتطوان' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Vente & location', ar: 'بيع وكراء' },
+      },
+      {
+        id: 'capnord-cat-land',
+        filterType: 'land',
+        title: { fr: 'Terrains', ar: 'أبقعة' },
+        subtitle: { fr: 'M’Diq & alentours', ar: 'مضيق وضواحيه' },
+        image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+        countLabel: { fr: 'Titres vérifiés', ar: 'رسوم مدققة' },
+      },
+      {
+        id: 'capnord-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous nos biens', ar: 'كل عقاراتنا' },
+        subtitle: { fr: 'Nord du Maroc · Vente & location', ar: 'شمال المغرب · بيع وكراء' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Cap Nord',
+      ar: 'اختيار كاب نور',
+    },
+    signatureSubtitle: {
+      fr: 'Trois adresses phares de la région de Tétouan.',
+      ar: 'ثلاثة عناوين بارزة في منطقة تطوان.',
+    },
+    signatureSlugs: [
+      'villa-vue-mer-mdiq-capnord',
+      'villa-cabo-negro-capnord',
+      'appartement-martil-capnord',
+    ],
+    about: {
+      title: {
+        fr: 'Une agence de confiance dans le Nord',
+        ar: 'وكالة موثوقة في الشمال',
+      },
+      lead: {
+        fr: 'Cap Nord Property est notée 3,9★ par 19 clients sur Google.',
+        ar: 'تحصل Cap Nord Property على تقييم 3.9★ من 19 عميلاً على جوجل.',
+      },
+      body: {
+        fr: 'De la vente d’une villa à M’Diq jusqu’à la gestion locative, notre équipe traite chaque dossier avec professionnalisme et courtoisie. Nous connaissons les réalités du marché nordiste — délais bancaires, transferts internationaux, titres fonciers — et nous restons présents à vos côtés y compris après la signature.',
+      ar: 'من بيع فيلا في مضيق إلى التدبير الكرائي، يعالج فريقنا كل ملف بمهنية وذوق حسن. نعرف واقع سوق الشمال — الآجال البنكية والتحويلات الدولية والرسوم العقارية — ونبقى إلى جانبكم حتى بعد التوقيع.',
+      },
+      values: {
+        fr: [
+          'Note 3,9★ sur Google · 19 avis (réel)',
+          'Spécialiste Tétouan, M’Diq et Cabo Negro',
+          'Suivi après vente et rapatriement des fonds',
+        ],
+        ar: [
+          'تقييم 3.9★ على جوجل · 19 تقييماً (فعلي)',
+          'متخصصون في تطوان ومضيق وكابو نيغرو',
+          'متابعة بعد البيع وإعادة تحويل الأموال',
+        ],
+      },
+      stats: [
+        {
+          value: '3,9★',
+          label: { fr: 'Note Google · 19 avis (réel)', ar: 'تقييم جوجل · 19 تقييماً (فعلي)' },
+        },
+        {
+          value: '24/7',
+          label: { fr: 'Suivi après vente (réel)', ar: 'متابعة بعد البيع (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Cap Nord',
+      ar: 'منهجية كاب نور',
+    },
+    advantagesSubtitle: {
+      fr: 'Un accompagnement qui ne s’arrête pas à la signature.',
+      ar: 'مرافقة لا تتوقف عند التوقيع.',
+    },
+    advantages: [
+      {
+        id: 'confiance',
+        icon: 'shield',
+        title: { fr: 'Confiance suivie', ar: 'ثقة متابعة' },
+        description: {
+          fr: 'Nous restons joignables après la vente : virements, documents et questions administratives.',
+          ar: 'نبقى متاحين بعد البيع: تحويلات ووثائق وأسئلة إدارية.',
+        },
+      },
+      {
+        id: 'vente',
+        icon: 'compass',
+        title: { fr: 'Vente structurée', ar: 'بيع منظم' },
+        description: {
+          fr: 'Estimation documentée, mise en valeur du bien et acheteurs qualifiés.',
+          ar: 'تقييم موثق وعرض للعقار ومشترون مؤهلون.',
+        },
+      },
+      {
+        id: 'international',
+        icon: 'landmark',
+        title: { fr: 'Transferts internationaux', ar: 'تحويلات دولية' },
+        description: {
+          fr: 'Accompagnement des vendeurs étrangers pour le rapatriement des fonds après vente.',
+          ar: 'مرافقة البائعين الأجانب في إعادة تحويل الأموال بعد البيع.',
+        },
+      },
+      {
+        id: 'gestion',
+        icon: 'key',
+        title: { fr: 'Gestion locative', ar: 'تدبير كرائي' },
+        description: {
+          fr: 'Recherche locataire, baux et encaissements pour vos biens du Nord.',
+          ar: 'بحث عن مستأجر وعقود وتحصيل لعقاراتكم في الشمال.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Côte nord',
+        ar: 'أسلوب الحياة · الساحل الشمالي',
+      },
+      headline: {
+        fr: 'De la Médina de Tétouan aux plages de M’Diq.',
+        ar: 'من مدينة تطوان العتيقة إلى شواطئ مضيق.',
+      },
+      lead: {
+        fr: 'Le Nord marocain conjugue patrimoine, montagne et stations balnéaires : un cadre de vie prisé des familles et des résidents secondaires.',
+        ar: 'يجمع الشمال المغربي بين التراث والجبال والمنتجعات الساحلية: إطار محبوب لدى العائلات وذوي الإقامات الثانوية.',
+      },
+      mainImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      highlights: [
+        {
+          title: { fr: 'M’Diq & Fnidec', ar: 'مضيق وفنيدق' },
+          description: {
+            fr: 'Stations familiales, plages surveillées et marchés animés.',
+            ar: 'منتجعات عائلية وشواطئ مراقبة وأسواق نشيطة.',
+          },
+        },
+        {
+          title: { fr: 'Cabo Negro', ar: 'كابو نيغرو' },
+          description: {
+            fr: 'Golfs, résidences privées et cadre naturel préservé.',
+            ar: 'ملاعب غولف وإقامات خاصة ومحيط طبيعي محفوظ.',
+          },
+        },
+        {
+          title: { fr: 'Martil & Tétouan', ar: 'مرتيل وتطوان' },
+          description: {
+            fr: 'Promenade maritime, université et Médina classée UNESCO.',
+            ar: 'ممشى بحري وجامعة ومدينة عتيقة مصنفة لدى اليونسكو.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Cap Nord',
+        ar: 'مشروعكم مع كاب نور',
+      },
+      headline: {
+        fr: 'De l’estimation au transfert des fonds.',
+        ar: 'من التقييم إلى تحويل الأموال.',
+      },
+      lead: {
+        fr: 'Quatre étapes, un suivi qui continue après la signature.',
+        ar: 'أربع مراحل ومتابعة تستمر بعد التوقيع.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Évaluer le bien', ar: 'تقييم العقار' },
+          description: {
+            fr: 'Estimation documentée fondée sur les transactions du secteur.',
+            ar: 'تقييم موثق مبني على معاملات المنطقة.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Présenter et visiter', ar: 'العرض والزيارة' },
+          description: {
+            fr: 'Mise en valeur, acheteurs qualifiés et visites organisées.',
+            ar: 'عرض احترافي ومشترون مؤهلون وزيارات منظمة.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Sécuriser l’acte', ar: 'تأمين العقد' },
+          description: {
+            fr: 'Dossier notarial vérifié et coordination jusqu’à la signature.',
+            ar: 'ملف توثيقي مدقق وتنسيق إلى غاية التوقيع.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Continuer à suivre', ar: 'المتابعة المستمرة' },
+          description: {
+            fr: 'Virements, rapatriement des fonds et questions après vente.',
+            ar: 'تحويلات وإعادة تحويل الأموال وأسئلة ما بعد البيع.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Des clients qui nous ont fait confiance.',
+        ar: 'عملاء أثروا بنا.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Nous avons vendu notre bien à M’Diq avec Cap Nord : professionnalisme et courtoisie tout au long, et un suivi même après la vente pour nos fonds.',
+            ar: 'بعنا عقارنا في مضيق مع كاب نور: مهنية وذوق طوال الطريق، ومتابعة بعد البيع لأموالنا.',
+          },
+          author: { fr: 'Alex L. (Client démo)', ar: 'ألكس ل. (عميل تجريبي)' },
+          context: { fr: 'Vente villa · M’Diq', ar: 'بيع فيلا · مضيق' },
+        },
+        {
+          quote: {
+            fr: 'Un interlocuteur unique, des réponses rapides et un dossier notarial préparé sans erreur. Je recommande Cap Nord Property.',
+            ar: 'مخاطب واحد وردود سريعة وملف توثيقي معدّ دون خطأ. أوصي بـ Cap Nord Property.',
+          },
+          author: { fr: 'Sophie M. (Cliente démo)', ar: 'صوفي م. (عميلة تجريبية)' },
+          context: { fr: 'Achat appartement · Martil', ar: 'شراء شقة · مرتيل' },
+        },
+        {
+          quote: {
+            fr: 'Gestion locative sérieuse : loyers perçus à temps et locataires bien sélectionnés pendant quatre ans.',
+            ar: 'تدبير كرائي جاد: إيجارات في الوقت المختار ومستأجرون جيدون الماختيار أربع سنوات.',
+          },
+          author: { fr: 'Karim B. (Client démo)', ar: 'كريم ب. (عميل تجريبي)' },
+          context: { fr: 'Gestion · Tétouan', ar: 'تدبير · تطوان' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'Cap Nord Property · Tétouan',
+        ar: 'كاب نور بروبرتيز · تطوان',
+      },
+      headline: {
+        fr: 'Parlons de votre bien dans le Nord.',
+        ar: 'لنتحدث عن عقاركم في الشمال.',
+      },
+      description: {
+        fr: 'Une estimation gratuite et un avis honnête : contactez Cap Nord Property.',
+        ar: 'تقييم مجاني ورأي صريح: تواصلوا مع Cap Nord Property.',
+      },
+      image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+    },
+    properties: capnordProperties,
+  },
+
+  'znaidi': {
+    slug: 'znaidi',
+    name: 'Agence Immobilière Znaidi',
+    arabicName: 'وكالة عقارية الزنايدي',
+    logoStyle: 'alamani',
+    heroStyle: 'cinematic',
+    heroCollectionLabel: {
+      fr: 'Location & vente · Tétouan · Avenue Seville',
+      ar: 'كراء وبيع · تطوان · شارع إشبيلية',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'Agence immobilière de location à Tétouan',
+      ar: 'وكالة عقارية للكراء بتطوان',
+    },
+    description: {
+      fr: 'Agence Immobilière Znaidi, N°4 Avenue Seville, Tétouan : locations, ventes et gestion accompagnées par M. Mohamed.',
+      ar: 'وكالة عقارية الزنايدي، الرقم 4 شارع إشبيلية، تطوان: كراء وبيع وتدبير بمرافقة السيد محمد.',
+    },
+    colors: {
+      primary: '#99523F',
+      primaryText: '#FDF7F3',
+      secondary: '#F4EAE2',
+      surface: '#FFFFFF',
+      surfaceMuted: '#F7EFE8',
+      accent: '#1F6F6B',
+      accentText: '#F2FBFA',
+      text: '#2B1D18',
+      textMuted: '#6B574E',
+      border: '#E8D8CD',
+    },
+    typography: {
+      displayFont: '"Playfair Display", Georgia, serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+    heroImageAlt: {
+      fr: 'Appartement avec terrasse proposé par Agence Immobilière Znaidi à Tétouan',
+      ar: 'شقة بشروفة تقدمها وكالة عقارية الزنايدي بتطوان',
+    },
+    heroHeadline: {
+      fr: 'Louer et vendre',
+      ar: 'الكراء والبيع',
+    },
+    heroHeadlineAccent: {
+      fr: 'avec le sourire.',
+      ar: 'ابتسامة.',
+    },
+    heroDescription: {
+      fr: 'Depuis l’Avenue Seville, Agence Immobilière Znaidi accompagne propriétaires et locataires à Tétouan : biens sélectionnés, visites chaleureuses et dossiers suivis avec attention.',
+      ar: 'من شارع إشبيلية، ترافق وكالة عقارية الزنايدي الملّاك والمستأجرين بتطوان: عقارات منتقاة وزيارات دافئة وملفات متابعة بعناية.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir les biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 5 39 00 00 04',
+    whatsapp: '+212 6 00 00 00 04',
+    email: 'contact@znaidi-demo.elarque.ma',
+    address: {
+      fr: 'N°4, Rue Ichbalia, Avenue Seville, Rue 3, Tétouan 93000',
+      ar: 'الرقم 4، زنقة اشبلية، شارع إشبيلية، زنقة 3، تطوان 93000',
+    },
+    workingHours: {
+      fr: 'Lun – Sam : 09h00 – 19h00',
+      ar: 'الإثنين – السبت: 09:00 – 19:00',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Agence Immobilière Znaidi · Avenue Seville',
+        ar: 'وكالة عقارية الزنايدي · شارع إشبيلية',
+      },
+      headline: {
+        fr: 'Une agence à taille humaine, dirigée par M. Mohamed.',
+        ar: 'وكالة بإنسانية يديرها السيد محمد.',
+      },
+      lead: {
+        fr: 'Accueil chaleureux, conseils honnêtes et confiance : c’est ce que nos clients retiennent depuis plus de dix ans.',
+        ar: 'استقبال دافئة ونصائح صادقة وثقة: هذا ما يذكره عملاؤنا منذ أكثر من عشر سنوات.',
+      },
+      body: {
+        fr: 'N°4 Rue Ichbalia, Avenue Seville, Rue 3 à Tétouan : notre équipe couvre la location, la vente et la gestion quotidienne des biens. Chaque locataire est sélectionné, chaque bail expliqué, chaque propriétaire informé. Note de 4,7★ sur Google, construite relation après relation.',
+        ar: 'الرقم 4 زنقة اشبلية، شارع إشبيلية، زنقة 3 بتطوان: يغطي فريقنا الكراء والبيع والتدبير اليومي للعقارات. كل مستأجر يُختار وكل عقد يُشرح وكل مالك يُبلَّغ. تقييم 4.7★ على جوجل، بُني علاقة بعد علاقة.',
+      },
+      mainImage: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      ctaLabel: {
+        fr: 'Découvrir l’agence',
+        ar: 'اكتشفوا الوكالة',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Nos secteurs',
+      ar: 'مناطقنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Locations et ventes à Tétouan et sur la côte.',
+      ar: 'كراء وبيع بتطوان وعلى الساحل.',
+    },
+    categories: [
+      {
+        id: 'znaidi-cat-rent-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements à louer', ar: 'شقق للكراء' },
+        subtitle: { fr: 'Souani, Seville & centre', ar: 'الصواني وإشبيلية والوسط' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Meublé & vide', ar: 'مفروش وفارغ' },
+      },
+      {
+        id: 'znaidi-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas', ar: 'فيلات' },
+        subtitle: { fr: 'Cabo Negro & Tétouan', ar: 'كابو نيغرو وتطوان' },
+        image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+        countLabel: { fr: 'Location & vente', ar: 'كراء وبيع' },
+      },
+      {
+        id: 'znaidi-cat-houses',
+        filterType: 'house',
+        title: { fr: 'Maisons & Studios', ar: 'منازل وستوديوهات' },
+        subtitle: { fr: 'Tétouan résidentiel', ar: 'تطوان السكنية' },
+        image: '/src/assets/images/prestige_routecasa_villa_1796908501894.jpg',
+        countLabel: { fr: 'Familial & étudiant', ar: 'عائلية وطلابية' },
+      },
+      {
+        id: 'znaidi-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous les biens', ar: 'كل العقارات' },
+        subtitle: { fr: 'Agence Znaidi · Tétouan', ar: 'وكالة الزنايدي · تطوان' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Znaidi',
+      ar: 'اختيار الزنايدي',
+    },
+    signatureSubtitle: {
+      fr: 'Trois biens du moment à Tétouan et sa côte.',
+      ar: 'ثلاثة عقارات للحظة بتطوان وساحلها.',
+    },
+    signatureSlugs: [
+      'appartement-t3-souani-znaidi',
+      'villa-location-cabo-negro-znaidi',
+      'appartement-vente-martil-znaidi',
+    ],
+    about: {
+      title: {
+        fr: 'Votre agence de confiance à Tétouan',
+        ar: 'وكالتكم الموثوقة بتطوان',
+      },
+      lead: {
+        fr: 'Agence Immobilière Znaidi est notée 4,7★ par 10 clients sur Google.',
+        ar: 'تحصل وكالة عقارية الزنايدي على تقييم 4.7★ من 10 عملاء على جوجل.',
+      },
+      body: {
+        fr: 'Basée Avenue Seville, notre agence est reconnue pour la personnalité de son dirigeant, M. Mohamed : professionnel, accueillant, serviable et digne de confiance selon nos clients. Nous prenons le temps d’écouter, d’expliquer les baux et de suivre chaque location ou vente du début à la fin.',
+      ar: 'من مقرها بشارع إشبيلية، تُعرف وكالتنا بشخصية مديرها السيد محمد: محترف ومرحب ومساعد وجدير بالثقة حسب عملائنا. نخصص وقتاً للإنصات وشرح العقود ومتابعة كل كراء أو بيع من البداية إلى النهاية.',
+      },
+      values: {
+        fr: [
+          'Note 4,7★ sur Google · 10 avis (réel)',
+          'N°4 Avenue Seville, Rue 3, Tétouan (réel)',
+          'Accueil personnalisé et conseils honnêtes',
+        ],
+        ar: [
+          'تقييم 4.7★ على جوجل · 10 تقييمات (فعلي)',
+          'الرقم 4 شارع إشبيلية، زنقة 3، تطوان (فعلي)',
+          'استقبال شخصي ونصائح صادقة',
+        ],
+      },
+      stats: [
+        {
+          value: '4,7★',
+          label: { fr: 'Note Google · 10 avis (réel)', ar: 'تقييم جوجل · 10 تقييمات (فعلي)' },
+        },
+        {
+          value: '10+',
+          label: { fr: 'Ans d’expérience (réel)', ar: 'سنوات خبرة (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Znaidi',
+      ar: 'منهجية الزنايدي',
+    },
+    advantagesSubtitle: {
+      fr: 'L’attention d’une agence de quartier, la rigueur d’un dossier suivi.',
+      ar: 'اهتمام وكالة الحي ودقة ملف متابع.',
+    },
+    advantages: [
+      {
+        id: 'accueil',
+        icon: 'compass',
+        title: { fr: 'Accueil chaleureux', ar: 'استقبال دافئ' },
+        description: {
+          fr: 'Un conseil patient et honnête, à l’avenue Seville comme par téléphone.',
+          ar: 'نصيحة صبورة وصادقة، بشارع إشبيلية أو عبر الهاتف.',
+        },
+      },
+      {
+        id: 'location',
+        icon: 'key',
+        title: { fr: 'Location & gestion', ar: 'كراء وتدبير' },
+        description: {
+          fr: 'Sélection locataire, baux clairs et encaissements suivis.',
+          ar: 'اختيار المستأجر وعقود واضحة وتحصيل متابع.',
+        },
+      },
+      {
+        id: 'vente',
+        icon: 'landmark',
+        title: { fr: 'Vente accompagnée', ar: 'بيع مرافق' },
+        description: {
+          fr: 'Estimation, visites et coordination notariale jusqu’à l’acte.',
+          ar: 'تقييم وزيارات وتنسيق توثيقي إلى غاية العقد.',
+        },
+      },
+      {
+        id: 'confiance',
+        icon: 'shield',
+        title: { fr: 'Confiance durable', ar: 'ثقة دائمة' },
+        description: {
+          fr: 'Des clients qui recommandent l’agence depuis plus de dix ans.',
+          ar: 'عملاء يوصون بالوكالة منذ أكثر من عشر سنوات.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Tétouan',
+        ar: 'أسلوب الحياة · تطوان',
+      },
+      headline: {
+        fr: 'Vivre Avenue Seville, au cœur du Tétouan résidentiel.',
+        ar: 'العيش بشارع إشبيلية، في قلب تطوان السكنية.',
+      },
+      lead: {
+        fr: 'Quartiers calmes, écoles, marchés et promenades : le quotidien tétouanais à portée de porte.',
+        ar: 'أحياء هادئة ومدارس وأسواق وجولات: الحياة اليومية بتطوان على بعد خطوات.',
+      },
+      mainImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      secondaryImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      highlights: [
+        {
+          title: { fr: 'Avenue Seville', ar: 'شارع إشبيلية' },
+          description: {
+            fr: 'Commerces, cafés et artère vivante du Tétouan résidentiel.',
+            ar: 'محلات ومطاعم وشريان حيوي في تطوان السكنية.',
+          },
+        },
+        {
+          title: { fr: 'Lot Souani', ar: 'لوت الصواني' },
+          description: {
+            fr: 'Résidences récentes, université et accès aéroport.',
+            ar: 'إقامات حديثة وجامعة ووصول إلى المطار.',
+          },
+        },
+        {
+          title: { fr: 'Côte de Tétouan', ar: 'ساحل تطوان' },
+          description: {
+            fr: 'Martil, M’Diq et Cabo Negro à quelques minutes.',
+            ar: 'مرتيل ومضيق وكابو نيغرو على بعد دقائق.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Znaidi',
+        ar: 'مشروعكم مع الزنايدي',
+      },
+      headline: {
+        fr: 'Un accompagnement simple et humain.',
+        ar: 'مرافقة بسيطة وإنسانية.',
+      },
+      lead: {
+        fr: 'Quatre étapes, une équipe qui vous écoute.',
+        ar: 'أربع مراحل وفريق يصغي إليكم.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Prendre rendez-vous', ar: 'حجز موعد' },
+          description: {
+            fr: 'À l’N°4 Avenue Seville ou par téléphone.',
+            ar: 'بالرقم 4 بشارع إشبيلية أو عبر الهاتف.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Définir le besoin', ar: 'تحديد الحاجة' },
+          description: {
+            fr: 'Location, vente ou gestion : nous cadrons budget et critères.',
+            ar: 'كراء أو بيع أو تدبير: نحدد الميزانية والمعايير.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter les biens', ar: 'معاينة العقارات' },
+          description: {
+            fr: 'Sélection de biens correspondant réellement à votre recherche.',
+            ar: 'اختيار عقارات تطابق بحثكم فعلاً.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Signer sereinement', ar: 'توقيع بثقة' },
+          description: {
+            fr: 'Bail ou acte notarial expliqué ligne à ligne avant signature.',
+            ar: 'عقد كرائي أو توثيقي يُشرح سطراً سطراً قبل التوقيع.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Des clients qui recommandent M. Mohamed.',
+        ar: 'عملاء يوصون بالسيد محمد.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'M. Mohamed est un professionnel, accueillant, serviable et digne de confiance. Je recommande vivement cette agence.',
+            ar: 'السيد محمد محترف ومرحب ومساعد وجدير بالثقة. أوصي بشدة بهذه الوكالة.',
+          },
+          author: { fr: 'Abdellah B. (Client démo)', ar: 'عبد الله ب. (عميل تجريبي)' },
+          context: { fr: 'Location T3 · Souani', ar: 'كراء T3 · الصواني' },
+        },
+        {
+          quote: {
+            fr: 'Bail expliqué clairement, locataire sélectionné avec soin : nous sommes rassurés depuis quatre ans.',
+            ar: 'عقد موضح بوضوح ومستأجر مختار بعناية: مطمئنون منذ أربع سنوات.',
+          },
+          author: { fr: 'Leïla K. (Cliente démo)', ar: 'ليلى ك. (عميلة تجريبية)' },
+          context: { fr: 'Gestion locative · Tétouan', ar: 'تدبير كرائي · تطوان' },
+        },
+        {
+          quote: {
+            fr: 'Vente rapide de notre appartement Avenue Seville, avec un suivi notarial carré et des conseils honnêtes.',
+            ar: 'بيع سريع لشقتنا بشارع إشبيلية مع متابعة توثيقية دقيقة ونصائح صادقة.',
+          },
+          author: { fr: 'Youssef T. (Client démo)', ar: 'يوسف ت. (عميل تجريبي)' },
+          context: { fr: 'Vente T2 · Seville', ar: 'بيع T2 · إشبيلية' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'N°4 Avenue Seville · Tétouan',
+        ar: 'الرقم 4 شارع إشبيلية · تطوان',
+      },
+      headline: {
+        fr: 'Passez nous voir Avenue Seville.',
+        ar: 'مرّوا علينا بشارع إشبيلية.',
+      },
+      description: {
+        fr: 'Agence Immobilière Znaidi vous accueille du lundi au samedi.',
+        ar: 'ترحّب بكم وكالة عقارية الزنايدي من الاثنين إلى السبت.',
+      },
+      image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+    },
+    properties: znaidiProperties,
+  },
+
+  'appart-tetuan': {
+    slug: 'appart-tetuan',
+    name: 'appart tetuan',
+    arabicName: 'شقق تطوان',
+    logoStyle: 'city',
+    heroStyle: 'cinematic',
+    heroCollectionLabel: {
+      fr: 'Appartements · Lot 475 Souani · Tétouan',
+      ar: 'شقق · لوت 475 الصواني · تطوان',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'Appartements à louer et à vendre à Tétouan',
+      ar: 'شقق للكراء والبيع بتطوان',
+    },
+    description: {
+      fr: 'appart tetuan : appartements soignés au Lot 475 Souani, idéaux pour séjours, études et résidence principale — note de 5,0★.',
+      ar: 'appart tetuan: شقق متقنة بلوت 475 الصواني، مثالية للإقامات والدراسة والسكن الرئيسي — تقييم 5.0★.',
+    },
+    colors: {
+      primary: '#0E7C5A',
+      primaryText: '#F3FBF7',
+      secondary: '#EAF6F1',
+      surface: '#FFFFFF',
+      surfaceMuted: '#E4F2EC',
+      accent: '#F2B441',
+      accentText: '#2A1D05',
+      text: '#0D2620',
+      textMuted: '#4A6B62',
+      border: '#D3E9E0',
+    },
+    typography: {
+      displayFont: '"Manrope", system-ui, sans-serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+    heroImageAlt: {
+      fr: 'Appartement avec terrasse au Lot 475 Souani, Tétouan',
+      ar: 'شقة بشروفة بلوت 475 الصواني، تطوان',
+    },
+    heroHeadline: {
+      fr: 'Un appartement à Tétouan,',
+      ar: 'شقة في تطوان،',
+    },
+    heroHeadlineAccent: {
+      fr: 'tout près de tout.',
+      ar: 'قريبة من كل شيء.',
+    },
+    heroDescription: {
+      fr: 'Des appartements propres et bien équipés au Lot 475 Souani : terrasses agréables, emplacement proche de l’aéroport et du centre, et une note de 5,0★ sur Google.',
+      ar: 'شقق نظيفة ومجهزة بلوت 475 الصواني: شرفات مريحة وموقع قرب المطار والوسط، وتقييم 5.0★ على جوجل.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir les appartements',
+      ar: 'اطلعوا على الشقق',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 7 66 26 15 36',
+    whatsapp: '+212 7 66 26 15 36',
+    email: 'contact@apparttetuan-demo.elarque.ma',
+    address: {
+      fr: 'ET.1 AP.2, 475 lot Souani, Tétouan 93000',
+      ar: 'ET.1 AP.2، لوت 475 الصواني، تطوان 93000',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 19h00 (Lun – Sam)',
+      ar: 'مفتوح · يغلق على الساعة 19:00 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'appart tetuan · Lot 475 Souani',
+        ar: 'شقق تطوان · لوت 475 الصواني',
+      },
+      headline: {
+        fr: 'Des séjours parfaits, du premier au dernier jour.',
+        ar: 'إقامات مثالية، من اليوم الأول إلى الأخير.',
+      },
+      lead: {
+        fr: 'Propreté, emplacement et terrasse : nos locataires reviennent pour la même raison — tout est prêt.',
+        ar: 'نظافة وموقع وشرفة: يعود مستأجرنا للسبب ذاته — كل شيء جاهز.',
+      },
+      body: {
+        fr: 'Au N ET.1 AP.2 du 475 Lot Souani, appart tetuan propose des appartements pensés pour le confort : cuisine équipée, linge de maison, wifi et terrasse. L’emplacement est plébiscité pour sa proximité avec l’aéroport de Tétouan et ses connexions vers le centre. Note de 5,0★ sur Google.',
+        ar: 'بالرقم ET.1 AP.2 بلوت 475 الصواني، تعرض appart tetuan شقق مصمّمة للراحة: مطبخ مجهز وغسيل منزلي وواي فاي وشرفة. الموقع محبوب لقربه من مطار تطوان ووصله بالوسط. تقييم 5.0★ على جوجل.',
+      },
+      mainImage: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+      secondaryImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      ctaLabel: {
+        fr: 'Nos appartements',
+        ar: 'شققنا',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Explorer les appartements',
+      ar: 'استكشفوا الشقق',
+    },
+    categoriesSubtitle: {
+      fr: 'Location longue durée, court séjour et vente au Souani.',
+      ar: 'كراء طويل المدى وإقامة قصيرة وبيع بالصواني.',
+    },
+    categories: [
+      {
+        id: 'apptetuan-cat-rent',
+        filterType: 'apartment',
+        title: { fr: 'Locations meublées', ar: 'كراء مفروش' },
+        subtitle: { fr: 'Lot Souani & alentours', ar: 'لوت الصواني وضواحيه' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Court & long séjour', ar: 'إقامة قصيرة وطويلة' },
+      },
+      {
+        id: 'apptetuan-cat-sale',
+        filterType: 'apartment',
+        title: { fr: 'Appartements à vendre', ar: 'شقق للبيع' },
+        subtitle: { fr: 'T3 & penthouses', ar: 'T3 وبنتهاوس' },
+        image: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+        countLabel: { fr: 'Prêts à habiter', ar: 'جاهزة للسكن' },
+      },
+      {
+        id: 'apptetuan-cat-studio',
+        filterType: 'house',
+        title: { fr: 'Studios & courts séjours', ar: 'ستوديوهات وإقامات قصيرة' },
+        subtitle: { fr: 'Proche aéroport', ar: 'قريب من المطار' },
+        image: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+        countLabel: { fr: 'Équipés & climatisés', ar: 'مجهزة ومكيّفة' },
+      },
+      {
+        id: 'apptetuan-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous les biens', ar: 'كل العقارات' },
+        subtitle: { fr: 'appart tetuan · Tétouan', ar: 'شقق تطوان · تطوان' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection appart tetuan',
+      ar: 'اختيار شقق تطوان',
+    },
+    signatureSubtitle: {
+      fr: 'Trois appartements phares du Lot 475 Souani.',
+      ar: 'ثلاث شقق بارزة بلوت 475 الصواني.',
+    },
+    signatureSlugs: [
+      'appartement-t2-souani-appart-tetuan',
+      'penthouse-lot-souani',
+      'appartement-avec-terrasse-souani',
+    ],
+    about: {
+      title: {
+        fr: 'L’appartement tétouanais, sans mauvaise surprise',
+        ar: 'شقة تطوانية دون مفاجآت سلبية',
+      },
+      lead: {
+        fr: 'appart tetuan est notée 5,0★ par 6 clients sur Google.',
+        ar: 'تحصل شقق تطوان على تقييم 5.0★ من 6 عملاء على جوجl.',
+      },
+      body: {
+        fr: 'Nos locataires apprécient surtout trois choses : l’emplacement proche de l’aéroport pour les vols du matin, la propreté constante des appartements et les terrasses agréables. Nous répondons jusqu’à 19h00, préparons les dossiers complets et accompagnons aussi bien les séjours courts que les résidences principales.',
+        ar: 'يقدّر مستأجرنا ثلاثة أشياء خصوصاً: الموقع القريب من المطار لرحلات الصباح والنظافة الدائمة للشقق والشرفات المريحة. نجيب حتى الساعة 19:00 ونعدّ الملفات الكاملة ونرافق الإقامات القصيرة والسكن الرئيسي.',
+      },
+      values: {
+        fr: [
+          'Note 5,0★ sur Google · 6 avis (réel)',
+          '475 Lot Souani, Tétouan 93000 (réel)',
+          'Ouvert jusqu’à 19h00 · 07 66 26 15 36 (réel)',
+        ],
+        ar: [
+          'تقييم 5.0★ على جوجل · 6 تقييمات (فعلي)',
+          'لوت 475 الصواني، تطوان 93000 (فعلي)',
+          'مفتوح حتى 19:00 · 07 66 26 15 36 (فعلي)',
+        ],
+      },
+      stats: [
+        {
+          value: '5,0★',
+          label: { fr: 'Note Google · 6 avis (réel)', ar: 'تقييم جوجل · 6 تقييمات (فعلي)' },
+        },
+        {
+          value: '19h',
+          label: { fr: 'Ouverture jusqu’à (réel)', ar: 'الفتح حتى (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode appart tetuan',
+      ar: 'منهجية شقق تطوان',
+    },
+    advantagesSubtitle: {
+      fr: 'Des appartements prêts à vivre, un emplacement plébiscité.',
+      ar: 'شقق جاهزة للحياة وموقع محبوب.',
+    },
+    advantages: [
+      {
+        id: 'emplacement',
+        icon: 'compass',
+        title: { fr: 'Emplacement clé', ar: 'موقع استراتيجي' },
+        description: {
+          fr: 'Proche aéroport de Tétouan, bien connecté au centre-ville.',
+          ar: 'قريب من مطار تطوان ومتصل جيداً بوسط المدينة.',
+        },
+      },
+      {
+        id: 'proprete',
+        icon: 'shield',
+        title: { fr: 'Propreté constante', ar: 'نظافة دائمة' },
+        description: {
+          fr: 'Appartements vérifiés et préparés avant chaque arrivée.',
+          ar: 'شقق مدققة ومعدّة قبل كل وصول.',
+        },
+      },
+      {
+        id: 'terrasse',
+        icon: 'key',
+        title: { fr: 'Terrasses agréables', ar: 'شرفات مريحة' },
+        description: {
+          fr: 'Un espace extérieur dans la plupart de nos biens.',
+          ar: 'فضاء خارجي في معظم عقاراتنا.',
+        },
+      },
+      {
+        id: 'disponibilite',
+        icon: 'landmark',
+        title: { fr: 'Réponse jusqu’à 19h', ar: 'رد حتى 19:00' },
+        description: {
+          fr: 'Une équipe joignable tous les jours jusqu’à la fermeture.',
+          ar: 'فريق متاح كل يوم حتى الإغلاق.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Lot Souani',
+        ar: 'أسلوب الحياة · لوت الصواني',
+      },
+      headline: {
+        fr: 'Tout près de l’aéroport, tout près du centre.',
+        ar: 'قريبون من المطار، قريبون من الوسط.',
+      },
+      lead: {
+        fr: 'Le Lot Souani offre un quotidien pratique : résidences récentes, commerces, université et accès rapide aux plages de Martil.',
+        ar: 'يوفر لوت الصواني حياة عملية: إقامات حديثة ومحلات وجامعة ووصول سريع إلى شواطئ مرتيل.',
+      },
+      mainImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      secondaryImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      highlights: [
+        {
+          title: { fr: 'Proche aéroport', ar: 'قرب المطار' },
+          description: {
+            fr: 'Idéal pour les vols du matin et les déplacements fréquents.',
+            ar: 'مثالي لرحلات الصباح والتنقلات المتكررة.',
+          },
+        },
+        {
+          title: { fr: 'Lot 475 Souani', ar: 'لوت 475 الصواني' },
+          description: {
+            fr: 'Résidences entretenues, parking et vie de quartier.',
+            ar: 'إقامات مصانة ومواقف وحياة حي.',
+          },
+        },
+        {
+          title: { fr: 'Centre de Tétouan', ar: 'وسط تطوان' },
+          description: {
+            fr: 'Commerces, université et Médina à quelques minutes.',
+            ar: 'محلات وجامعة ومدينة عتيقة على بعد دقائق.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre séjour avec appart tetuan',
+        ar: 'إقامتكم مع شقق تطوان',
+      },
+      headline: {
+        fr: 'Réserver, arriver, se sentir chez soi.',
+        ar: 'الحجز والوصول والشعور بالبيت.',
+      },
+      lead: {
+        fr: 'Quatre étapes pour un séjour sans friction.',
+        ar: 'أربع مراحل لإقامة دون تعقيد.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Nous contacter', ar: 'التواصل' },
+          description: {
+            fr: 'Appelez le 07 66 26 15 36 ou écrivez-nous jusqu’à 19h.',
+            ar: 'اتصلوا بالرقم 07 66 26 15 36 أو راسلونا حتى 19:00.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Choisir l’appartement', ar: 'اختيار الشقة' },
+          description: {
+            fr: 'Durée, surface et budget : nous proposons la bonne adresse.',
+            ar: 'المدة والمساحة والميزانية: نقترح العنوان المناسب.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Réception des clés', ar: 'استلام المفاتيح' },
+          description: {
+            fr: 'Appartement prêt, propre et équipé à votre arrivée.',
+            ar: 'شقة جاهزة ونظيفة ومجهزة عند وصولكم.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Profiter du séjour', ar: 'استمتاع بالإقامة' },
+          description: {
+            fr: 'Assistance disponible pendant toute la durée du séjour.',
+            ar: 'مساعدة متاحة طوال مدة الإقامة.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Des séjours parfaits, notés 5,0★.',
+        ar: 'إقامات مثالية بتقييم 5.0★.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Séjour merveilleux ! Tout était parfait dès le début : l’appartement très propre et bien situé, proche de tout.',
+            ar: 'إقامة رائعة! كان كل شيء مثالياً من البداية: الشقة نظيفة جداً وموقعها ممتاز، قريبة من كل شيء.',
+          },
+          author: { fr: 'Nadia L. (Cliente démo)', ar: 'نادية ل. (عميلة تجريبية)' },
+          context: { fr: 'Court séjour · Souani', ar: 'إقامة قصيرة · الصواني' },
+        },
+        {
+          quote: {
+            fr: 'Emplacement excellent pour mon vol du matin, terrasse agréable et appartement impeccable. Je reviendrai.',
+            ar: 'موقع ممتاز لرحلتي الصباحية وشرفة مريحة وشقة نظيفة تماماً. سأعود.',
+          },
+          author: { fr: 'Luca M. (Client démo)', ar: 'لوكا م. (عميل تجريبي)' },
+          context: { fr: 'Séjour 2 nuits · Tétouan', ar: 'إقامة ليلتين · تطوان' },
+        },
+        {
+          quote: {
+            fr: 'Réservation simple, réponse rapide et appartement conforme aux photos. Très bon rapport qualité-prix.',
+            ar: 'حجز بسيط ورد سريع وشقة مطابقة للصور. جودة سعر ممتازة.',
+          },
+          author: { fr: 'Sara O. (Cliente démo)', ar: 'سارة و. (عميلة تجريبية)' },
+          context: { fr: 'Location longue durée · Souani', ar: 'كراء طويل المدى · الصواني' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: '475 Lot Souani · Tétouan',
+        ar: 'لوت 475 الصواني · تطوان',
+      },
+      headline: {
+        fr: 'Réservez votre appartement à Tétouan.',
+        ar: 'احجزوا شقتكم في تطوان.',
+      },
+      description: {
+        fr: 'appelez le 07 66 26 15 36 — ouvert jusqu’à 19h00.',
+        ar: 'اتصلوا بالرقم 07 66 26 15 36 — مفتوح حتى 19:00.',
+      },
+      image: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+    },
+    properties: appartTetuanProperties,
+  },
+
+  'immobilier-respect': {
+    slug: 'immobilier-respect',
+    name: 'Immobilier Respect',
+    arabicName: 'العقار باحترام',
+    logoStyle: 'capital',
+    heroStyle: 'editorial-split',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Av. El Ouahda · Tétouan',
+      ar: 'وكالة عقارية · شارع الوحدة · تطوان',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'L’immobilier traité avec respect',
+      ar: 'العقار يُدار باحترام',
+    },
+    description: {
+      fr: 'Immobilier Respect accompagne acheteurs, vendeurs et locataires à Tétouan avec écoute, rigueur et transparence — note de 5,0★.',
+      ar: 'يرافق العقار باحترام المشترين والبائعين والمستأجرين بتطوان بإنصات ودقة وشفافية — تقييم 5.0★.',
+    },
+    colors: {
+      primary: '#2F3E6E',
+      primaryText: '#F5F7FC',
+      secondary: '#EFF0F6',
+      surface: '#FFFFFF',
+      surfaceMuted: '#E9EBF3',
+      accent: '#C8A45C',
+      accentText: '#241D0C',
+      text: '#171A24',
+      textMuted: '#555A6E',
+      border: '#DEDFE9',
+    },
+    typography: {
+      displayFont: '"Cormorant Garamond", Georgia, serif',
+      bodyFont: '"Manrope", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+    heroImageAlt: {
+      fr: 'Résidence proposée par Immobilier Respect à Tétouan',
+      ar: 'إقامة يقدّمها العقار باحترام بتطوان',
+    },
+    heroHeadline: {
+      fr: 'Un immobilier',
+      ar: 'عقار',
+    },
+    heroHeadlineAccent: {
+      fr: 'traité avec respect.',
+      ar: 'يُدار باحترام.',
+    },
+    heroDescription: {
+      fr: 'À l’Av. El Ouahda, Immobilier Respect écoute d’abord, conseille ensuite et sécurise chaque dossier — vente, location ou terrain — jusqu’à la signature.',
+      ar: 'بشارع الوحدة، يصغي العقار باحترام أولاً ثم ينصح ويؤمن كل ملف — بيع أو كراء أو بقعة — إلى غاية التوقيع.',
+    },
+    heroPrimaryCta: {
+      fr: 'Découvrir nos biens',
+      ar: 'اكتشفوا عقاراتنا',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 5 39 00 00 08',
+    whatsapp: '+212 6 00 00 00 08',
+    email: 'contact@respect-demo.elarque.ma',
+    address: {
+      fr: 'HJCF+QJ9, Av. El Ouahda, Tétouan',
+      ar: 'HJCF+QJ9، شارع الوحدة، تطوان',
+    },
+    workingHours: {
+      fr: 'Ouvert · Ferme à 17h00 (Lun – Sam)',
+      ar: 'مفتوح · يغلق على الساعة 17:00 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Immobilier Respect · Av. El Ouahda',
+        ar: 'العقار باحترام · شارع الوحدة',
+      },
+      headline: {
+        fr: 'Respecter le client, respecter le bien, respecter le délai.',
+        ar: 'احترام العميل، احترام العقار، احترام الأجل.',
+      },
+      lead: {
+        fr: 'Une agence qui prend le temps d’écouter avant de proposer, et qui explique chaque ligne avant de signer.',
+        ar: 'وكالة تخصص وقتاً للإنصات قبل العرض، وتشرح كل سطر قبل التوقيع.',
+      },
+      body: {
+        fr: 'Au HJCF+QJ9 de l’Avenue El Ouahda à Tétouan, Immobilier Respect couvre la vente, la location et les terrains. Nos clients apprécient notre écoute et notre transparence sur les prix, les charges et les délais : c’est cette exigence qui nous vaut une note de 5,0★ sur Google.',
+        ar: 'بالرقم HJCF+QJ9 بشارع الوحدة بتطوان، يغطي العقار باحترام البيع والكراء والأبقعة. يقدّر عملاؤنا إنصاتنا وشفافيتك في الأسعار والتكاليف والآجال: هذا المعيار يمنحنا تقييم 5.0★ على جوجل.',
+      },
+      mainImage: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+      secondaryImage: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+      ctaLabel: {
+        fr: 'Notre manière de faire',
+        ar: 'طريقتنا في العمل',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Nos biens',
+      ar: 'عقاراتنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Appartements, villas, maisons et terrains à Tétouan.',
+      ar: 'شقق وفيلات ومنازل وأبقعة بتطوان.',
+    },
+    categories: [
+      {
+        id: 'respect-cat-apartments',
+        filterType: 'apartment',
+        title: { fr: 'Appartements & Penthouses', ar: 'شقق وبنتهاوس' },
+        subtitle: { fr: 'Av. El Ouahda & Tétouan', ar: 'شارع الوحدة وتطوان' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Vente & location', ar: 'بيع وكراء' },
+      },
+      {
+        id: 'respect-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas', ar: 'فيلات' },
+        subtitle: { fr: 'Tétouan résidentiel', ar: 'تطوان السكنية' },
+        image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+        countLabel: { fr: 'Jardins & piscines', ar: 'حدائق ومسابح' },
+      },
+      {
+        id: 'respect-cat-houses',
+        filterType: 'house',
+        title: { fr: 'Maisons & Terrains', ar: 'منازل وأبقعة' },
+        subtitle: { fr: 'El Ouahda & alentours', ar: 'الوحدة وضواحيها' },
+        image: '/src/assets/images/prestige_routecasa_villa_1796908501894.jpg',
+        countLabel: { fr: 'Dépendances & titres', ar: 'ملحقات ورسوم' },
+      },
+      {
+        id: 'respect-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous nos biens', ar: 'كل عقاراتنا' },
+        subtitle: { fr: 'Immobilier Respect · Tétouan', ar: 'العقار باحترام · تطوان' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Respect',
+      ar: 'اختيار باحترام',
+    },
+    signatureSubtitle: {
+      fr: 'Trois dossiers du moment à Tétouan.',
+      ar: 'ثلاثة ملفات للحظة بتطوان.',
+    },
+    signatureSlugs: [
+      'appartement-t3-av-el-ouahda-respect',
+      'villa-jardin-tetouan-respect',
+      'penthouse-respect-tetouan',
+    ],
+    about: {
+      title: {
+        fr: 'Une agence à l’écoute, notée 5,0★',
+        ar: 'وكالة مصغية بتقييم 5.0★',
+      },
+      lead: {
+        fr: 'Immobilier Respect est notée 5,0★ par ses clients sur Google.',
+        ar: 'يحصل العقار باحترام على تقييم 5.0★ من عملائه على جوجل.',
+      },
+      body: {
+        fr: 'Notre force tient dans la relation : temps d’écoute, conseils honnêtes et transparence sur chaque étape. Que vous vendiez une villa, louiez un T2 ou acquériez un terrain Avenue El Ouahda, le même standard s’applique — respect du client, respect du bien, respect des délais.',
+        ar: 'قوتنا في العلاقة: وقت للإنصات ونصائح صادقة وشفافية في كل خطوة. سواء بعتم فيلا أو أكرّرتم T2 أو اقتنيتم بقعة بشارع الوحدة، فالمعيار واحد — احترام العميل واحترام العقار واحترام الآجال.',
+      },
+      values: {
+        fr: [
+          'Note 5,0★ sur Google (réel)',
+          'Av. El Ouahda, Tétouan — ouvert jusqu’à 17h',
+          'Écoute, transparence et suivi notarial',
+        ],
+        ar: [
+          'تقييم 5.0★ على جوجل (فعلي)',
+          'شارع الوحدة، تطوان — مفتوح حتى 17:00',
+          'إنصات وشفافية ومتابعة توثيقية',
+        ],
+      },
+      stats: [
+        {
+          value: '5,0★',
+          label: { fr: 'Note Google (réel)', ar: 'تقييم جوجل (فعلي)' },
+        },
+        {
+          value: '17h',
+          label: { fr: 'Fermeture quotidienne (réel)', ar: 'الإغلاق اليومي (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Respect',
+      ar: 'منهجية باحترام',
+    },
+    advantagesSubtitle: {
+      fr: 'Trois promesses tenues à chaque dossier.',
+      ar: 'ثلاث وعود تُفي بها في كل ملف.',
+    },
+    advantages: [
+      {
+        id: 'ecoute',
+        icon: 'compass',
+        title: { fr: 'Écoute d’abord', ar: 'الإنصات أولاً' },
+        description: {
+          fr: 'Nous comprenons votre projet avant de proposer un seul bien.',
+          ar: 'نفهم مشروعكم قبل أن نعرض أي عقار.',
+        },
+      },
+      {
+        id: 'transparence',
+        icon: 'shield',
+        title: { fr: 'Transparence', ar: 'شفافية' },
+        description: {
+          fr: 'Prix, charges et délais expliqués clairement, sans surprise.',
+          ar: 'الأسعار والتكاليف والآجال موضحة بوضوح دون مفاجآت.',
+        },
+      },
+      {
+        id: 'dossier',
+        icon: 'landmark',
+        title: { fr: 'Dossier sécurisé', ar: 'ملف مؤمّن' },
+        description: {
+          fr: 'Titres vérifiés et coordination notariale jusqu’à l’acte.',
+          ar: 'رسوم مدققة وتنسيق توثيقي إلى غاية العقد.',
+        },
+      },
+      {
+        id: 'suivi',
+        icon: 'key',
+        title: { fr: 'Suivi personnel', ar: 'متابعة شخصية' },
+        description: {
+          fr: 'Un interlocuteur unique jusqu’à la remise des clés.',
+          ar: 'مخاطب واحد إلى غاية تسليم المفاتيح.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Avenue El Ouahda',
+        ar: 'أسلوب الحياة · شارع الوحدة',
+      },
+      headline: {
+        fr: 'Le Tétouan résidentiel au quotidien.',
+        ar: 'تطوان السكنية في الحياة اليومية.',
+      },
+      lead: {
+        fr: 'Écoles, marchés, parcs et transports : l’Avenue El Ouahda et ses environs offrent un cadre familial pratique.',
+        ar: 'مدارس وأسواق وحدائق ونقل: يوفر شارع الوحدة وضواحيه محيطاً عائلياً عملياً.',
+      },
+      mainImage: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+      secondaryImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      highlights: [
+        {
+          title: { fr: 'Av. El Ouahda', ar: 'شارع الوحدة' },
+          description: {
+            fr: 'Artère résidentielle animée, commerces et services.',
+            ar: 'شريان سكني نشط ومحلات وخدمات.',
+          },
+        },
+        {
+          title: { fr: 'Centre de Tétouan', ar: 'وسط تطوان' },
+          description: {
+            fr: 'Université, Médina et administrés à quelques minutes.',
+            ar: 'جامعة ومدينة عتيقة وإدارات على بعد دقائق.',
+          },
+        },
+        {
+          title: { fr: 'Côte proche', ar: 'الساحل القريب' },
+          description: {
+            fr: 'Martil et la plage à un quart d’heure.',
+            ar: 'مرتيل والشاطئ على ربع ساعة.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Respect',
+        ar: 'مشروعكم مع باحترام',
+      },
+      headline: {
+        fr: 'Quatre étapes, zéro mauvaise surprise.',
+        ar: 'أربع مراحل وصفر مفاجآت.',
+      },
+      lead: {
+        fr: 'Une méthode claire, du premier rendez-vous à la signature.',
+        ar: 'منهجية واضحة من أول موعد إلى التوقيع.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Écouter', ar: 'الإنصات' },
+          description: {
+            fr: 'Un premier rendez-vous pour comprendre votre besoin réel.',
+            ar: 'موعد أول لفهم حاجتكم الحقيقية.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Conseiller', ar: 'النصيحة' },
+          description: {
+            fr: 'Une sélection honnête, même si elle est courte.',
+            ar: 'اختيار صادق حتى لو كان قصيراً.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter', ar: 'المعاينة' },
+          description: {
+            fr: 'Visites organisées et informations complètes sur chaque bien.',
+            ar: 'زيارات منظمة ومعلومات كاملة عن كل عقار.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Signer', ar: 'التوقيع' },
+          description: {
+            fr: 'Dossier notarial vérifié et remise des clés suivie.',
+            ar: 'ملف توثيقي مدقق وتسليم مفاتيح متابع.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Le respect, noté 5,0★.',
+        ar: 'الاحترام، بتقييم 5.0★.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Des conseils honnêtes et un dossier notarial impeccable. On se sent respecté du début à la fin.',
+            ar: 'نصائح صادقة وملف توثيقي مثالي. نشعر بالاحترام من البداية إلى النهاية.',
+          },
+          author: { fr: 'Farah B. (Cliente démo)', ar: 'فرح ب. (عميلة تجريبية)' },
+          context: { fr: 'Achat T3 · Av. El Ouahda', ar: 'شراء T3 · شارع الوحدة' },
+        },
+        {
+          quote: {
+            fr: 'Estimation juste, visites rapides et vente conclue dans les temps. Je recommande sans hésiter.',
+            ar: 'تقييم عادل وزيارات سريعة وبيع مكتمل في الأجل. أوصي دون تردد.',
+          },
+          author: { fr: 'Hassan R. (Client démo)', ar: 'حسن ر. (عميل تجريبي)' },
+          context: { fr: 'Vente maison · Tétouan', ar: 'بيع منزل · تطوان' },
+        },
+        {
+          quote: {
+            fr: 'Location trouvée en une semaine, bail expliqué clairement et aucun frais caché.',
+            ar: 'كراء وجدناه في أسبوع وعقد موضح دون رسوم خفية.',
+          },
+          author: { fr: 'Imane S. (Cliente démo)', ar: 'إيمان س. (عميلة تجريبية)' },
+          context: { fr: 'Location T2 · Tétouan', ar: 'كراء T2 · تطوان' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'Av. El Ouahda · Tétouan',
+        ar: 'شارع الوحدة · تطوان',
+      },
+      headline: {
+        fr: 'Discutons de votre projet avec respect.',
+        ar: 'لنناقش مشروعكم باحترام.',
+      },
+      description: {
+        fr: 'Immobilier Respect vous reçoit jusqu’à 17h00, du lundi au samedi.',
+        ar: 'يستقبلكم العقار باحترام حتى الساعة 17:00، من الاثنين إلى السبت.',
+      },
+      image: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+    },
+    properties: respectProperties,
+  },
+
+  'por-tu-casa': {
+    slug: 'por-tu-casa',
+    name: 'Por Tu Casa',
+    arabicName: 'بور تو كازا',
+    logoStyle: 'zannane',
+    heroStyle: 'cinematic',
+    heroCollectionLabel: {
+      fr: 'Agence immobilière · Av. Al Joulane · Tétouan',
+      ar: 'وكالة عقارية · شارع الجولان · تطوان',
+    },
+    city: { fr: 'Tétouan', ar: 'تطوان' },
+    country: { fr: 'Maroc', ar: 'المغرب' },
+    tagline: {
+      fr: 'Votre maison, notre priorité',
+      ar: 'بيتكم أولويتنا',
+    },
+    description: {
+      fr: 'Por Tu Casa accompagne locataires, acheteurs et propriétaires à Tétouan, M’Diq et Cabo Negro — note de 5,0★.',
+      ar: 'ترافق Por Tu Casa المستأجرين والمشترين والملّاك بتطوان ومضيق وكابو نيغرو — تقييم 5.0★.',
+    },
+    colors: {
+      primary: '#55643F',
+      primaryText: '#F8F9F3',
+      secondary: '#F0F1E6',
+      surface: '#FFFFFF',
+      surfaceMuted: '#EDEFDF',
+      accent: '#D98E4B',
+      accentText: '#2A1708',
+      text: '#22261A',
+      textMuted: '#5E6450',
+      border: '#DFE2D2',
+    },
+    typography: {
+      displayFont: '"Playfair Display", Georgia, serif',
+      bodyFont: '"DM Sans", system-ui, sans-serif',
+      arabicFont: '"Cairo", sans-serif',
+    },
+    heroImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+    heroImageAlt: {
+      fr: 'Villa avec piscine proposée par Por Tu Casa à M’Diq',
+      ar: 'فيلا بمسبح تقدمها Por Tu Casa في مضيق',
+    },
+    heroHeadline: {
+      fr: 'Por tu casa,',
+      ar: 'بور تو كازا،',
+    },
+    heroHeadlineAccent: {
+      fr: 'por nosotros.',
+      ar: 'من أجلكم.',
+    },
+    heroDescription: {
+      fr: 'Agence immobilière à Tétouan : appartements Avenue Al Joulane, villas à M’Diq, terrains à Cabo Negro — un service chaleureux noté 5,0★ sur Google.',
+      ar: 'وكالة عقارية بتطوان: شقق بشارع الجولان وفيلات بمضيق وأبقعة بكابو نيغرو — خدمة دافئة بتقييم 5.0★ على جوجل.',
+    },
+    heroPrimaryCta: {
+      fr: 'Voir nos biens',
+      ar: 'اطلعوا على العقارات',
+    },
+    heroSecondaryCta: {
+      fr: 'Nous contacter',
+      ar: 'تواصل معنا',
+    },
+    phone: '+212 6 62 36 21 11',
+    whatsapp: '+212 6 62 36 21 11',
+    email: 'contact@portucasa-demo.elarque.ma',
+    address: {
+      fr: 'N 11, Rue 04, Av. Al Joulane, Tétouan 93000',
+      ar: 'رقم 11، زنقة 04، شارع الجولان، تطوان 93000',
+    },
+    workingHours: {
+      fr: 'Ouvre à 15h00 (Lun – Sam)',
+      ar: 'يفتح على الساعة 15:00 (الإثنين – السبت)',
+    },
+    socialLinks: {
+      instagram: 'https://instagram.com',
+      linkedin: 'https://linkedin.com',
+      facebook: 'https://facebook.com',
+    },
+    brandIntro: {
+      eyebrow: {
+        fr: 'Por Tu Casa · Av. Al Joulane, Tétouan',
+        ar: 'بور تو كازا · شارع الجولان، تطوان',
+      },
+      headline: {
+        fr: 'Service d’excellence, à votre écoute.',
+        ar: 'خدمة متميزة، في خدمتكم.',
+      },
+      lead: {
+        fr: 'Une agence jeune et attentive : chaque client reçoit le même soin, du studio à la villa.',
+        ar: 'وكالة شابة ومهتمة: كل عميل يحظى بالعناية نفسها، من الستوديو إلى الفيلا.',
+      },
+      body: {
+        fr: 'Au N 11 de la Rue 04, Avenue Al Joulane à Tétouan, Por Tu Casa couvre la location, la vente et les terrains sur Tétouan et sa côte. Notre équipe répond à partir de 15h00, prépare chaque dossier avec soin et assure un service d’excellence salué par nos clients — note de 5,0★ sur Google.',
+        ar: 'بالرقم 11 بزنقة 04، شارع الجولان بتطوان، تغطي Por Tu Casa الكراء والبيع والأبقعة بتطوان وساحلها. يجيب فريقنا ابتداءً من الساعة 15:00 ويعدّ كل ملف بعناية ويخدم بتميز يمتدحه عملاؤنا — تقييم 5.0★ على جوجل.',
+      },
+      mainImage: '/src/assets/images/atlas_maarif_terrace_1796908500874.jpg',
+      secondaryImage: '/src/assets/images/atlas_hero_bouskoura_1796907762335.jpg',
+      ctaLabel: {
+        fr: 'Découvrir Por Tu Casa',
+        ar: 'اكتشفوا Por Tu Casa',
+      },
+    },
+    categoriesTitle: {
+      fr: 'Explorer nos biens',
+      ar: 'استكشفوا عقاراتنا',
+    },
+    categoriesSubtitle: {
+      fr: 'Locations et ventes entre Avenue Al Joulane et la côte.',
+      ar: 'كراء وبيع بين شارع الجولان والساحل.',
+    },
+    categories: [
+      {
+        id: 'porcasa-cat-rent',
+        filterType: 'apartment',
+        title: { fr: 'Appartements & Studios', ar: 'شقق وستوديوهات' },
+        subtitle: { fr: 'Av. Al Joulane & Martil', ar: 'شارع الجولان ومرتيل' },
+        image: '/src/assets/images/atlas_anfa_apartment_1796907766225.jpg',
+        countLabel: { fr: 'Meublé & vide', ar: 'مفروش وفارغ' },
+      },
+      {
+        id: 'porcasa-cat-villas',
+        filterType: 'villa',
+        title: { fr: 'Villas & Terrains', ar: 'فيلات وأبقعة' },
+        subtitle: { fr: 'M’Diq & Cabo Negro', ar: 'مضيق وكابو نيغرو' },
+        image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+        countLabel: { fr: 'Piscines & vues', ar: 'مسابح وإطلالات' },
+      },
+      {
+        id: 'porcasa-cat-houses',
+        filterType: 'house',
+        title: { fr: 'Maisons de ville', ar: 'منازل حضرية' },
+        subtitle: { fr: 'Rue 04 & Tétouan', ar: 'زنقة 04 وتطوان' },
+        image: '/src/assets/images/prestige_routecasa_villa_1796908501894.jpg',
+        countLabel: { fr: 'Toits-terrasses', ar: 'أسطح' },
+      },
+      {
+        id: 'porcasa-cat-all',
+        filterType: 'all',
+        title: { fr: 'Tous nos biens', ar: 'كل عقاراتنا' },
+        subtitle: { fr: 'Por Tu Casa · Tétouan', ar: 'Por Tu Casa · تطوان' },
+        image: '/src/assets/images/atlas_cfc_residence_1796908500007.jpg',
+        countLabel: { fr: '6 biens en démo', ar: '6 عقارات تجريبية' },
+      },
+    ],
+    signatureTitle: {
+      fr: 'Sélection Por Tu Casa',
+      ar: 'اختيار Por Tu Casa',
+    },
+    signatureSubtitle: {
+      fr: 'Trois adresses du moment à Tétouan et sa côte.',
+      ar: 'ثلاثة عناوين للحظة بتطوان وساحلها.',
+    },
+    signatureSlugs: [
+      'villa-piscine-mdiq-porcasa',
+      'appartement-av-al-joulane-porcasa',
+      'appartement-vente-martil-porcasa',
+    ],
+    about: {
+      title: {
+        fr: 'Un service d’excellence à Tétouan',
+        ar: 'خدمة متميزة بتطوان',
+      },
+      lead: {
+        fr: 'Por Tu Casa est notée 5,0★ par ses clients sur Google.',
+        ar: 'يحصل Por Tu Casa على تقييم 5.0★ من عملائه على جوجل.',
+      },
+      body: {
+        fr: 'Notre clientèle nous reconnaît pour la rapidité de réponse, l’excellence du service et le soin apporté à chaque dossier. De l’Avenue Al Joulane à Cabo Negro, nous accompagnons locataires, acquéreurs et propriétaires avec la même attention — et une équipe joignable à partir de 15h00.',
+        ar: 'يتعرف عملاؤنا على سرعة ردينا وتميز خدمتنا والعناية بكل ملف. من شارع الجولان إلى كابو نيغرو، نرافق المستأجرين والمشترين والملّاك بالعناية نفسها — وفريق متاح ابتداءً من الساعة 15:00.',
+      },
+      values: {
+        fr: [
+          'Note 5,0★ sur Google (réel)',
+          'N 11 Rue 04 Av. Al Joulane, Tétouan (réel)',
+          '06 62 36 21 11 · ouverture à 15h (réel)',
+        ],
+        ar: [
+          'تقييم 5.0★ على جوجل (فعلي)',
+          'رقم 11 زنقة 04 شارع الجولان، تطوان (فعلي)',
+          '06 62 36 21 11 · الفتح على 15:00 (فعلي)',
+        ],
+      },
+      stats: [
+        {
+          value: '5,0★',
+          label: { fr: 'Note Google (réel)', ar: 'تقييم جوجل (فعلي)' },
+        },
+        {
+          value: '15h',
+          label: { fr: 'Ouverture (réel)', ar: 'الفتح (فعلي)' },
+        },
+        {
+          value: '6',
+          label: { fr: 'Biens en démonstration', ar: 'عقارات تجريبية' },
+        },
+      ],
+      demoDisclaimer: {
+        fr: 'Biens, prix et témoignages de démonstration fictifs générés pour illustrer la maquette.',
+        ar: 'عقارات وأسعار وشهادات افتراضية مخصصة لأغراض العرض التجريبي فقط.',
+      },
+    },
+    advantagesTitle: {
+      fr: 'La méthode Por Tu Casa',
+      ar: 'منهجية Por Tu Casa',
+    },
+    advantagesSubtitle: {
+      fr: 'Un service attentif, du premier appel aux clés.',
+      ar: 'خدمة مهتمة من أول اتصال إلى المفاتيح.',
+    },
+    advantages: [
+      {
+        id: 'service',
+        icon: 'compass',
+        title: { fr: 'Service d’excellence', ar: 'خدمة متميزة' },
+        description: {
+          fr: 'Réponses rapides, dossiers soignés et suivi régulier.',
+          ar: 'ردود سريعة وملفات متقنة ومتابعة منتظمة.',
+        },
+      },
+      {
+        id: 'selection',
+        icon: 'key',
+        title: { fr: 'Biens sélectionnés', ar: 'عقارات منتقاة' },
+        description: {
+          fr: 'Seuls des biens conformes à votre recherche sont présentés.',
+          ar: 'لا تُعرض إلا عقارات تطابق بحثكم.',
+        },
+      },
+      {
+        id: 'cote',
+        icon: 'landmark',
+        title: { fr: 'Maîtrise de la côte', ar: 'إلمام بالساحل' },
+        description: {
+          fr: 'Tétouan, Martil, M’Diq et Cabo Negro : nous connaissons chaque secteur.',
+          ar: 'تطوان ومرتيل ومضيق وكابو نيغرو: نعرف كل منطقة.',
+        },
+      },
+      {
+        id: 'transparence',
+        icon: 'shield',
+        title: { fr: 'Zéro frais caché', ar: 'صفر رسوم خفية' },
+        description: {
+          fr: 'Conditions expliquées clairement avant tout engagement.',
+          ar: 'شروط موضحة بوضوح قبل أي التزام.',
+        },
+      },
+    ],
+    lifestyle: {
+      eyebrow: {
+        fr: 'Art de vivre · Avenue Al Joulane',
+        ar: 'أسلوب الحياة · شارع الجولان',
+      },
+      headline: {
+        fr: 'De la rue 04 aux plages de M’Diq.',
+        ar: 'من زنقة 04 إلى شواطئ مضيق.',
+      },
+      lead: {
+        fr: 'Vie de quartier animée, commerces à portée et stations balnéaires à quelques minutes : le meilleur du Tétouan du quotidien.',
+        ar: 'حياة حي نشيطة ومحلات في المتناول ومنتجعات ساحلية على بعد دقائق: أفضل ما في تطوان اليومية.',
+      },
+      mainImage: '/src/assets/images/atlas_aindiab_penthouse_1796907766934.jpg',
+      secondaryImage: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+      highlights: [
+        {
+          title: { fr: 'Av. Al Joulane', ar: 'شارع الجولان' },
+          description: {
+            fr: 'Commerces, cafés et vie de quartier au quotidien.',
+            ar: 'محلات ومطاعم وحياة حي يومية.',
+          },
+        },
+        {
+          title: { fr: 'Martil', ar: 'مرتيل' },
+          description: {
+            fr: 'Plage, promenade et restauration à dix minutes.',
+            ar: 'شاطئ وممشى ومطاعم على عشر دقائق.',
+          },
+        },
+        {
+          title: { fr: 'M’Diq & Cabo Negro', ar: 'مضيق وكابو نيغرو' },
+          description: {
+            fr: 'Villas, golfs et escapades le week-end.',
+            ar: 'فيلات وملاعب غولف ورحلات نهاية الأسبوع.',
+          },
+        },
+      ],
+    },
+    process: {
+      eyebrow: {
+        fr: 'Votre projet avec Por Tu Casa',
+        ar: 'مشروعكم مع Por Tu Casa',
+      },
+      headline: {
+        fr: 'Un accompagnement simple et attentionné.',
+        ar: 'مرافقة بسيطة ومهتمة.',
+      },
+      lead: {
+        fr: 'Quatre étapes, une équipe à votre écoute.',
+        ar: 'أربع مراحل وفريق مصغي إليكم.',
+      },
+      steps: [
+        {
+          number: '01',
+          title: { fr: 'Appeler ou passer', ar: 'الاتصال أو الزيارة' },
+          description: {
+            fr: '06 62 36 21 11 — équipe disponible à partir de 15h.',
+            ar: '06 62 36 21 11 — فريق متاح ابتداءً من 15:00.',
+          },
+        },
+        {
+          number: '02',
+          title: { fr: 'Cadrer le projet', ar: 'تحديد المشروع' },
+          description: {
+            fr: 'Location, achat ou vente : nous définissons ensemble les critères.',
+            ar: 'كراء أو شراء أو بيع: نحدد المعايير معاً.',
+          },
+        },
+        {
+          number: '03',
+          title: { fr: 'Visiter', ar: 'المعاينة' },
+          description: {
+            fr: 'Biens présentés seulement s’ils correspondent réellement.',
+            ar: 'لا تُعرض العقارات إلا إن طابقت فعلاً.',
+          },
+        },
+        {
+          number: '04',
+          title: { fr: 'Concrétiser', ar: 'الإنجاز' },
+          description: {
+            fr: 'Dossier clair, signature et remise des clés accompagnées.',
+            ar: 'ملف واضح وتوقيع وتسليم مفاتيح بمرافقة.',
+          },
+        },
+      ],
+    },
+    testimonials: {
+      eyebrow: {
+        fr: 'Retours d’expérience',
+        ar: 'شهادات العملاء',
+      },
+      headline: {
+        fr: 'Un service salué, noté 5,0★.',
+        ar: 'خدمة ممتدحة بتقييم 5.0★.',
+      },
+      demoNote: {
+        fr: 'Témoignages fictifs rédigés à des fins de démonstration.',
+        ar: 'شهادات افتراضية لأغراض العرض التجريبي فقط.',
+      },
+      items: [
+        {
+          quote: {
+            fr: 'Excellent service, réponse rapide et appartement conforme. Je recommande Por Tu Casa les yeux fermés.',
+            ar: 'خدمة ممتازة ورد سريع وشقة مطابقة. أوصي بـ Por Tu Casa دون تردد.',
+          },
+          author: { fr: 'Rachid H. (Client démo)', ar: 'رشيد ح. (عميل تجريبي)' },
+          context: { fr: 'Location T2 · Av. Al Joulane', ar: 'كراء T2 · شارع الجولان' },
+        },
+        {
+          quote: {
+            fr: 'Villa à M’Diq trouvée en deux visites, dossier notarial préparé sans aucune erreur.',
+            ar: 'فيلا في مضيق وجدناها بزيارتين وملف توثيقي معدّ دون أي خطأ.',
+          },
+          author: { fr: 'Sofia & Karim D. (Clients démo)', ar: 'صوفيا وكريم د. (عميلان تجريبيان)' },
+          context: { fr: 'Achat villa · M’Diq', ar: 'شراء فيلا · مضيق' },
+        },
+        {
+          quote: {
+            fr: 'Toujours joignables, conseils honnêtes sur les prix et un vrai sens du service.',
+            ar: 'متواصلون دائماً ونصائح صادقة في الأسعار وsense حقيقي للخدمة.',
+          },
+          author: { fr: 'Nadia F. (Cliente démo)', ar: 'نادية ف. (عميلة تجريبية)' },
+          context: { fr: 'Vente terrain · Cabo Negro', ar: 'بيع بقعة · كابو نيغرو' },
+        },
+      ],
+    },
+    closingCta: {
+      eyebrow: {
+        fr: 'N 11 Rue 04 · Av. Al Joulane',
+        ar: 'رقم 11 زنقة 04 · شارع الجولان',
+      },
+      headline: {
+        fr: 'Trouvons votre prochaine adresse.',
+        ar: 'لنجد عنوانكم القادم.',
+      },
+      description: {
+        fr: 'Por Tu Casa vous répond au 06 62 36 21 11, à partir de 15h00.',
+        ar: 'يجيبكم Por Tu Casa على الرقم 06 62 36 21 11، ابتداءً من 15:00.',
+      },
+      image: '/src/assets/images/atlas_darbouazza_villa_1796908502387.jpg',
+    },
+    properties: porTuCasaProperties,
   },
 };
 

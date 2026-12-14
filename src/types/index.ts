@@ -112,7 +112,7 @@ export interface ClientConfig {
   slug: string;
   name: string;
   arabicName: string;
-  logoStyle: 'atlas' | 'prestige' | 'zannane' | 'alamani' | 'sun' | 'capital' | 'city';
+  logoStyle: 'atlas' | 'prestige' | 'zannane' | 'alamani' | 'sun' | 'capital' | 'city' | 'akaria' | 'vip';
   heroStyle: 'editorial-split' | 'cinematic';
   heroCollectionLabel: LocalizedText;
   city: LocalizedText;

@@ -187,6 +187,56 @@ export function AgencyLogo({ client, lang, inverted = false }: AgencyLogoProps) 
             stroke="none"
           />
         </svg>
+      ) : client.logoStyle === 'akaria' ? (
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 28 28"
+          fill="none"
+          aria-hidden="true"
+          className="shrink-0"
+        >
+          <path
+            d="M5.5 24V13.5C5.5 8.53 9.53 4.5 14.5 4.5C19.47 4.5 23.5 8.53 23.5 13.5V24"
+            stroke={strokeColor}
+            strokeWidth="1.5"
+            strokeLinecap="square"
+          />
+          <path
+            d="M10.5 24V14.5C10.5 11.74 12.74 9.5 15.5 9.5C18.26 9.5 20.5 11.74 20.5 14.5V24"
+            stroke={strokeColor}
+            strokeWidth="1.3"
+            strokeLinecap="square"
+          />
+          <path
+            d="M3 24H25"
+            stroke={accentColor}
+            strokeWidth="1.7"
+            strokeLinecap="square"
+          />
+        </svg>
+      ) : client.logoStyle === 'vip' ? (
+        <svg
+          width="28"
+          height="28"
+          viewBox="0 0 28 28"
+          fill="none"
+          aria-hidden="true"
+          className="shrink-0"
+        >
+          <path
+            d="M4.5 9.5L9 13.5L14 6L19 13.5L23.5 9.5L21.5 21H6.5L4.5 9.5Z"
+            stroke={strokeColor}
+            strokeWidth="1.5"
+            strokeLinejoin="miter"
+          />
+          <path
+            d="M8 24.5H20"
+            stroke={accentColor}
+            strokeWidth="1.7"
+            strokeLinecap="square"
+          />
+        </svg>
       ) : (
         <svg
           width="28"
